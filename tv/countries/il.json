@@ -375,7 +375,21 @@
         "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/_rohpO16gRc"
+        "https://www.youtube-nocookie.com/embed/X4Q1SKbrni4"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "U0Luj4dEMgU1Sf",
+    "name": "One",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8"
       ]
     },
     "languages": [

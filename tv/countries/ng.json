@@ -18,7 +18,7 @@
     "name": "Africa Independent Television",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/9ZpR2dG7zKI"
+        "https://www.youtube-nocookie.com/embed/XTjoEbCgvSw"
       ]
     },
     "languages": [
@@ -351,11 +351,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "2th9bgm2fgVzrm",
+    "name": "Silverbird News 24",
+    "sources": {
+      "streams": [
+        "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ng",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "eTR6HfJcfuibOg",
     "name": "Sunna TV",
     "sources": {
       "streams": [
         "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_015/Stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ng",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Am4Jb6RFmtHHBI",
+    "name": "Superscreen TV",
+    "sources": {
+      "streams": [
+        "https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8"
       ]
     },
     "languages": [
@@ -397,7 +425,7 @@
     "name": "TrustTV News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/exajo0jdzEE"
+        "https://www.youtube-nocookie.com/embed/7gWgh_5XkjY"
       ]
     },
     "languages": [

@@ -33,7 +33,7 @@
     "name": "Citizen TV Kenya",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/xaQxH1VINx4"
+        "https://www.youtube-nocookie.com/embed/2bIZjpYG-_s"
       ]
     },
     "languages": [
@@ -148,25 +148,11 @@
     "name": "NTV Kenya",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/w5WdbabJgy0"
+        "https://www.youtube-nocookie.com/embed/iiiPNyuVmXA"
       ]
     },
     "languages": [
       "eng"
-    ],
-    "country": "ke",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "QNrQ5ZEGUQREnZ",
-    "name": "Ramogi TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/TCANURcm3mw"
-      ]
-    },
-    "languages": [
-      "luo"
     ],
     "country": "ke",
     "isGeoBlocked": false

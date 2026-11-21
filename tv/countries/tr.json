@@ -198,21 +198,7 @@
     "name": "Ankara Büyükşehir Belediyesi",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/t67tCvsDIt4"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Zzw5XdFQULzoOQ",
-    "name": "Aras TV",
-    "sources": {
-      "streams": [
-        "https://2.rtmp.org/tv217/yayin.stream/playlist.m3u8"
+        "https://www.youtube-nocookie.com/embed/l3wDTgt2dl8"
       ]
     },
     "languages": [
@@ -259,20 +245,6 @@
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/ykRVR5Vc2WU"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lHa4V9RdrTKUbj",
-    "name": "ATV Alanya",
-    "sources": {
-      "streams": [
-        "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -641,20 +613,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ZF8u92PVuJI4iM",
-    "name": "EKOTÜRK TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Sxkj7OuMj-Y"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "6TzIP2eJ3m8bpX",
     "name": "Elsharq TV",
     "sources": {
@@ -816,20 +774,6 @@
       "streams": [
         "https://edge2.taksimbilisim.com/ftvturk/bant1/playlist.m3u8",
         "https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4WUKZJPvirxz3S",
-    "name": "FRT TV",
-    "sources": {
-      "streams": [
-        "https://edge1.taksimbilisim.com/frttv/bant1/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1166,20 +1110,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "s5TJFofoYPgAud",
-    "name": "Kanal B",
-    "sources": {
-      "streams": [
-        "https://tv.kanalb.tr/hls/kanalb/index.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "LoETX183ZYEwUc",
     "name": "Kanal Firat",
     "sources": {
@@ -1323,7 +1253,7 @@
     "name": "Koza TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/rcZVJhX4aMU"
+        "https://www.youtube-nocookie.com/embed/KlqQwKOS67E"
       ]
     },
     "languages": [],
@@ -1451,20 +1381,6 @@
     },
     "languages": [
       "ara"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "kAe6ZeSL18s1wy",
-    "name": "Meltem TV",
-    "sources": {
-      "streams": [
-        "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
     ],
     "country": "tr",
     "isGeoBlocked": false
@@ -1970,6 +1886,9 @@
     "sources": {
       "streams": [
         "https://tjktv-live.tjk.org/tjktv.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/N2QB1tNk4Yw"
       ]
     },
     "languages": [
@@ -2092,20 +2011,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "BpkMtsoRspK7u5",
-    "name": "TRT Genc",
-    "sources": {
-      "streams": [
-        "https://tv-trtgenc.medya.trt.com.tr/master.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "owJJC4tX2SQL4u",
     "name": "TRT Haber",
     "sources": {
@@ -2190,7 +2095,7 @@
     "name": "TRT عربي",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/TzfFcz3wd0o"
+        "https://www.youtube-nocookie.com/embed/b-fcHOnDXDc"
       ]
     },
     "languages": [
