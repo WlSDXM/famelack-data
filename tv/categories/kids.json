@@ -117,6 +117,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "seqaCHQa1FBzut",
+    "name": "Antiks Cartoons: Antiks",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/y_2VlKE0-i0"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "MrDAdB1Ld8qhDL",
     "name": "Aqlvoy",
     "sources": {
@@ -220,8 +234,7 @@
     "name": "Balapan",
     "sources": {
       "streams": [
-        "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8",
-        "https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv"
+        "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -456,17 +469,17 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "J6iMoLxR0lXzRq",
-    "name": "Carousel International",
+    "nanoid": "hHP7RghMB1V7G5",
+    "name": "Cartoon Cartoons",
     "sources": {
       "streams": [
-        "https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv"
+        "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8"
       ]
     },
     "languages": [
-      "rus"
+      "eng"
     ],
-    "country": "ru",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -518,7 +531,7 @@
     "name": "Cartoon Network Africa",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/n4QuZi4XeqQ"
+        "https://www.youtube-nocookie.com/embed/kpsn8vhqZEI"
       ]
     },
     "languages": [
@@ -1504,6 +1517,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "e5EXvO8ucfhlsQ",
+    "name": "Leo Si Penjaga Alam",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Goei2Jla1kI"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "aWUdvngHDj9fCb",
     "name": "Logos TV Kids",
     "sources": {
@@ -1572,6 +1599,20 @@
     ],
     "country": "us",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hhUo0EEZEaHSNk",
+    "name": "Mini Disco",
+    "sources": {
+      "streams": [
+        "https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1c3190affe00013a80ac/720p.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "UuFMTGs8Wi2JhV",
@@ -1682,7 +1723,9 @@
         "https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "uk",
     "isGeoBlocked": false
   },
@@ -1746,26 +1789,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "pZCVQARMPmXKYC",
-    "name": "Mult International",
-    "sources": {
-      "streams": [
-        "https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Pl9PpHSjGV5iKN",
     "name": "Multilandia",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8",
-        "https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv"
+        "https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -1864,6 +1892,20 @@
     "sources": {
       "streams": [
         "https://x1colegal.com/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dlSxOcHpkY3viD",
+    "name": "NickOnline Bob Esponja",
+    "sources": {
+      "streams": [
+        "https://bob.x1colegal.com/hls/stream.m3u8"
       ]
     },
     "languages": [
@@ -2129,7 +2171,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/s5bYj_8cZCk"
+        "https://www.youtube-nocookie.com/embed/tp4biyJDa_c"
       ]
     },
     "languages": [
@@ -2417,7 +2459,9 @@
         "https://stream8.cinerama.uz/1425/tracks-v1a1/mono.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "rus"
+    ],
     "country": "ru",
     "isGeoBlocked": false
   },
@@ -2547,7 +2591,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/1A9Cusk04HM"
+        "https://www.youtube-nocookie.com/embed/-RVGk6H4sME"
       ]
     },
     "languages": [
@@ -2561,7 +2605,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/CI1CV-Dp-Nw"
+        "https://www.youtube-nocookie.com/embed/ChH7KoWQC7Q"
       ]
     },
     "languages": [
@@ -2874,6 +2918,48 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "2D3mvKU83H0BcS",
+    "name": "TVG Cativos",
+    "sources": {
+      "streams": [
+        "https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "glg"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "I3jUy3oDUIauWJ",
+    "name": "TVG Mocinos",
+    "sources": {
+      "streams": [
+        "https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "glg"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bOTfsbySIujWPT",
+    "name": "TVG Pequerrechos",
+    "sources": {
+      "streams": [
+        "https://crtvg-xabarinr1-schlive.flumotion.cloud/crtvglive/smil:channel6PRG.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "glg"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "XS1GBLfk5lOEUi",
     "name": "TVOKids",
     "sources": {
@@ -2920,7 +3006,6 @@
     "name": "V gostyakh u skazki",
     "sources": {
       "streams": [
-        "https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv",
         "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -3057,25 +3142,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5tnyJyKLhuRZfm",
-    "name": "ZB Cartoon",
-    "sources": {
-      "streams": [
-        "https://server.zillarbarta.com/zbcatun/video.m3u8"
-      ]
-    },
-    "languages": [
-      "ben"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "kz1QrxbntvR2ns",
     "name": "Zig & Sharko",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/hWDQZeOraxs"
+        "https://www.youtube-nocookie.com/embed/pBOw6WTwhM8"
       ]
     },
     "languages": [
@@ -3119,7 +3190,7 @@
     "name": "小猪佩奇 中文官方 - Peppa Pig",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/quln7ex5__k"
+        "https://www.youtube-nocookie.com/embed/5a-wGO_fBQg"
       ]
     },
     "languages": [

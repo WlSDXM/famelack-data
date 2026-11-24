@@ -92,7 +92,9 @@
         "https://cdn.faina.ir/faina-stream/tenants/3887e2cb-0766-419d-ac8a-6303ca2f09dc/videos/8582ec07-fbdf-4ef1-9ccd-346fcd76aac2/hls/master.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "ara"
+    ],
     "country": "ir",
     "isGeoBlocked": false
   },
@@ -202,7 +204,9 @@
         "https://rdejhls.wns.live/hls/stream.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fas"
+    ],
     "country": "ir",
     "isGeoBlocked": false
   },
@@ -824,6 +828,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "hukeqny6nOwPuT",
+    "name": "WiseHumanTv",
+    "sources": {
+      "streams": [
+        "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "far"
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "3CG7FQ47ykhGlU",
     "name": "YourTime TV",
     "sources": {
@@ -845,7 +863,9 @@
         "https://zedhls.wns.live/hls/stream.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fas"
+    ],
     "country": "ir",
     "isGeoBlocked": false
   }

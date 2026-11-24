@@ -406,20 +406,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "pJ7YczawHcfulu",
-    "name": "Polsat 1",
-    "sources": {
-      "streams": [
-        "https://raw.githubusercontent.com/yaskar661-lgtm/poland-iptv/refs/heads/main/test/polsat1.m3u8"
-      ]
-    },
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "HCuXiJRBY0QrpX",
     "name": "Puls 2",
     "sources": {
@@ -666,7 +652,7 @@
     "name": "Telewizja Gorzów",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/jJbFdZTObUw"
+        "https://www.youtube-nocookie.com/embed/3I4kL80MGlI"
       ]
     },
     "languages": [
@@ -788,6 +774,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9s6DDTJkNu9V38",
+    "name": "Telewizja Zabrze",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/z6SWNeoBHuU"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "zfdmNYbszO1KPF",
     "name": "Telewizja Żary",
     "sources": {
@@ -877,20 +877,6 @@
     "sources": {
       "streams": [
         "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8"
-      ]
-    },
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "zMypLTHEp0Mc0j",
-    "name": "TVK SMNT",
-    "sources": {
-      "streams": [
-        "https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8"
       ]
     },
     "languages": [

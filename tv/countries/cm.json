@@ -9,10 +9,24 @@
     },
     "languages": [
       "eng",
-      "fre"
+      "fra"
     ],
     "country": "cm",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KhnM4S53bCT3Jr",
+    "name": "Balafon TV",
+    "sources": {
+      "streams": [
+        "https://broadcasting-channels.com:9044/hls/test.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "cm",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "vSeAetx7SHaifK",
@@ -57,15 +71,14 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "i8vFqkaXpB4jHk",
-    "name": "For You TV",
+    "nanoid": "kAGSorpcyVgeyz",
+    "name": "Laura Dave Media TV",
     "sources": {
       "streams": [
-        "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8"
+        "https://streaming.lauradavemedia.com/ldm/index.m3u8"
       ]
     },
     "languages": [
-      "eng",
       "fra"
     ],
     "country": "cm",

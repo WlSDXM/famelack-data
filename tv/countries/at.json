@@ -113,20 +113,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "m2x8vdlVVOzPv2",
-    "name": "kanal3",
-    "sources": {
-      "streams": [
-        "https://ms02.w24.at/R9Partner/kanal3.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "at",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "5tTy78tgvm7wa1",
     "name": "KIT-TV",
     "sources": {
@@ -169,20 +155,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uezYMaUqM1TDux",
-    "name": "KT1",
-    "sources": {
-      "streams": [
-        "https://ms02.w24.at/R9Partner/kt1.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "at",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1dXe5ax8yeuJDo",
     "name": "Kurier TV",
     "sources": {
@@ -212,34 +184,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "9llJxc5Zi2OtF9",
-    "name": "LT1",
-    "sources": {
-      "streams": [
-        "https://ms02.w24.at/R9Partner/lt1.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "at",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "hUh8zOVsiGJwtZ",
-    "name": "N1 TV",
-    "sources": {
-      "streams": [
-        "https://ms02.w24.at/R9Partner/noentv.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "at",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1VnHK2mZ0MLj12",
     "name": "oe24 TV",
     "sources": {
@@ -259,6 +203,20 @@
     "sources": {
       "streams": [
         "https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gRCF1WhcrFMXld",
+    "name": "ORF 1",
+    "sources": {
+      "streams": [
+        "https://test02.mdn.ors.at/orf/orf1/qxa/manifest.m3u8"
       ]
     },
     "languages": [
