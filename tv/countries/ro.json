@@ -707,20 +707,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uFc4JRQCXBgXRD",
-    "name": "MISA TV Czech",
-    "sources": {
-      "streams": [
-        "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ces"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "yJ3aMpGOP5xWgf",
     "name": "MISA TV English",
     "sources": {
@@ -965,6 +951,20 @@
     "sources": {
       "streams": [
         "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0hTvnidOr78iNU",
+    "name": "Radio Romania Iasi",
+    "sources": {
+      "streams": [
+        "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8"
       ]
     },
     "languages": [

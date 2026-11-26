@@ -1487,20 +1487,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "0LyDCyOi0Q8ryz",
-    "name": "Real Madrid TV",
-    "sources": {
-      "streams": [
-        "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "zDikndhUvyLg4v",
     "name": "Real Madrid TV English",
     "sources": {
