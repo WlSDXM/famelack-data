@@ -210,37 +210,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "mOtDCafl4XcV9g",
-    "name": "NHK World Premium",
-    "sources": {
-      "streams": [
-        "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "jpn",
-      "spa"
-    ],
-    "country": "jp",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bt1m1v4h1CmExI",
-    "name": "NHK World-Japan",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/IimtbuqYIE8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "vMc3oAwSMrTDCX",
     "name": "NTV News",
     "sources": {
