@@ -16,7 +16,7 @@
     "name": "3rd HOUSE Inamuragasaki Rooftop West Inamuragasaki View",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/m1N7uTOuL3s"
+        "https://www.youtube-nocookie.com/embed/P1ORVXwyVmQ"
       ]
     },
     "languages": [],
@@ -724,7 +724,7 @@
     "name": "Baix Guinardó",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/YDCeNHGaids"
+        "https://www.youtube-nocookie.com/embed/GRNE5qloJYg"
       ]
     },
     "languages": [],
@@ -1588,7 +1588,7 @@
     "name": "Castro Street Cam 1",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/0btoMOU65l4"
+        "https://www.youtube-nocookie.com/embed/F48xEXE3kc0"
       ]
     },
     "languages": [],
@@ -1780,7 +1780,7 @@
     "name": "Chicago Lakefront",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/skPY3SM1rMk"
+        "https://www.youtube-nocookie.com/embed/ShAGygSr6eg"
       ]
     },
     "languages": [],
@@ -1924,7 +1924,7 @@
     "name": "Collins Avenue Street Cam",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/agHAKy2vBFk"
+        "https://www.youtube-nocookie.com/embed/TOh3goh96Ig"
       ]
     },
     "languages": [],
@@ -2453,6 +2453,18 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/MA5BTAmKdiY"
+      ]
+    },
+    "languages": [],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Z2bPrPjoHTosEv",
+    "name": "Downtown Fort Myers Riverfront",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/kpWnoebtRSI"
       ]
     },
     "languages": [],
@@ -3060,6 +3072,30 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "yOR0iblvPjTl5I",
+    "name": "Fort Lauderdale New River East",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/V9KFzNWp89U"
+      ]
+    },
+    "languages": [],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ws79q8BhBEmyyf",
+    "name": "Fort Lauderdale New River West",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/aV8CHuen3Ss"
+      ]
+    },
+    "languages": [],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "tbLJvP37bsMtfB",
     "name": "Fountain, Wolsztyn",
     "sources": {
@@ -3340,7 +3376,7 @@
     "name": "Goioerê Av. Curitiba Cam 3",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/IPR2ENWQlrs"
+        "https://www.youtube-nocookie.com/embed/ik8bDvCepG4"
       ]
     },
     "languages": [],
@@ -3904,7 +3940,7 @@
     "name": "Hawick High Street",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/iv1tXUGk6Cs"
+        "https://www.youtube-nocookie.com/embed/L4kdNh_yh8I"
       ]
     },
     "languages": [],
@@ -3916,7 +3952,7 @@
     "name": "Helsinki City & Harbor",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/LMZQ7eFhm58"
+        "https://www.youtube-nocookie.com/embed/I-fAu5oh7qM"
       ]
     },
     "languages": [],
@@ -5200,7 +5236,7 @@
     "name": "Las Vegas Sphere",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/3ycp7Zk1Uj4"
+        "https://www.youtube-nocookie.com/embed/-pitu_IFPZk"
       ]
     },
     "languages": [],
@@ -5980,19 +6016,7 @@
     "name": "Masjid Al Haram",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/XHiQeDeJRkU"
-      ]
-    },
-    "languages": [],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5e2bMY8P1Bm1FX",
-    "name": "Masjid al-Haram Kaaba",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Vaxx4-bADzg"
+        "https://www.youtube-nocookie.com/embed/SMqiHkAOG2Q"
       ]
     },
     "languages": [],
@@ -7084,7 +7108,7 @@
     "name": "Obor Square",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/CxF5cepTZWI"
+        "https://www.youtube-nocookie.com/embed/TeHf_5SpGc8"
       ]
     },
     "languages": [],
@@ -7356,18 +7380,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gHV381PMBEkppR",
-    "name": "Orbeli Street",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Y4G5H53X7Tw"
-      ]
-    },
-    "languages": [],
-    "country": "am",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "BnrsodzLxK84zY",
     "name": "Osaka Castle & Skyline",
     "sources": {
@@ -7452,11 +7464,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PjBGcqGuuurhdF",
-    "name": "Osaka Skyline",
+    "nanoid": "XTvb3V4LL4eqC0",
+    "name": "Osaka Panorama",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Fu08U6nlCSY"
+        "https://www.youtube-nocookie.com/embed/5vssLYz9tXo"
       ]
     },
     "languages": [],
@@ -7756,7 +7768,7 @@
     "name": "Pattaya Beach Road",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/8_JFNcN9CcY"
+        "https://www.youtube-nocookie.com/embed/7m9gD7pH0Yw"
       ]
     },
     "languages": [],
@@ -8068,7 +8080,7 @@
     "name": "Plaza de Armas Querétaro",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/atnlXDMAMmE"
+        "https://www.youtube-nocookie.com/embed/SLvOttPCHz8"
       ]
     },
     "languages": [],
@@ -8284,7 +8296,7 @@
     "name": "Prospekt Prosveshcheniya",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/W8sC8vPV6x0"
+        "https://www.youtube-nocookie.com/embed/Thqw6l0xn9g"
       ]
     },
     "languages": [],
@@ -9088,7 +9100,7 @@
     "name": "Sapporo Tanukikoji 8-Chome Intersection",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/uCaPYtIwU28"
+        "https://www.youtube-nocookie.com/embed/mm9oPT5yh_E"
       ]
     },
     "languages": [],
@@ -9269,6 +9281,18 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/pIeKqCpbVWA"
+      ]
+    },
+    "languages": [],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "L1jT9Gx0fI6XcP",
+    "name": "Şebinkarahisar Town Square",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Glb0_npjygU"
       ]
     },
     "languages": [],
@@ -10516,7 +10540,7 @@
     "name": "Sydney Panorama",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/tW9FvNGB52U"
+        "https://www.youtube-nocookie.com/embed/cb_McItYfKM"
       ]
     },
     "languages": [],
@@ -12232,7 +12256,7 @@
     "name": "Warsaw Skyline",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/xJ9CTH-mWzM"
+        "https://www.youtube-nocookie.com/embed/mKm41X1UvBM"
       ]
     },
     "languages": [],
@@ -12256,7 +12280,7 @@
     "name": "Watertown Public Square",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/S5di7iFfRCY"
+        "https://www.youtube-nocookie.com/embed/WKKucL0z5GY"
       ]
     },
     "languages": [],
@@ -12329,18 +12353,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/AKGqd20ik_A"
-      ]
-    },
-    "languages": [],
-    "country": "il",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "6ntgiQRVpNp0EC",
-    "name": "Western Wall Panorama",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/77akujLn4k8"
       ]
     },
     "languages": [],
@@ -12617,6 +12629,18 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/GC5RY3zipa4"
+      ]
+    },
+    "languages": [],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HOeG6O4Yp6M4U1",
+    "name": "Zócalo Mexico City",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/5lyJD0YF8b8"
       ]
     },
     "languages": [],

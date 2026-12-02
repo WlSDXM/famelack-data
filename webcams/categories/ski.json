@@ -960,18 +960,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "UsKIzWqM4bC4Yn",
-    "name": "Mountain High Upper Chisolm",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/pRb7_M_nzYo"
-      ]
-    },
-    "languages": [],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "EzVBeyFu9iTbj1",
     "name": "Mountain High West Base",
     "sources": {
@@ -1101,6 +1089,18 @@
     },
     "languages": [],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0yJImHotu31tWF",
+    "name": "Pescul Ski Civetta",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/pOlhytIVzSk"
+      ]
+    },
+    "languages": [],
+    "country": "it",
     "isGeoBlocked": false
   },
   {

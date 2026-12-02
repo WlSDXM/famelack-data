@@ -88,7 +88,7 @@
     "name": "Baix Guinardó",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/YDCeNHGaids"
+        "https://www.youtube-nocookie.com/embed/GRNE5qloJYg"
       ]
     },
     "languages": [],
@@ -125,6 +125,18 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/Y53K1dakbw0"
+      ]
+    },
+    "languages": [],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vRjq32eoz4pOVq",
+    "name": "Beach Bar & Seaside Promenade",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/AsQ3ZybvKV4"
       ]
     },
     "languages": [],
@@ -1169,18 +1181,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/HYAfFvdRvdA"
-      ]
-    },
-    "languages": [],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "EvHIa8G0IDwPHI",
-    "name": "Pozo Izquierdo Beach",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/PN6BN5fqw18"
       ]
     },
     "languages": [],

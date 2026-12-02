@@ -364,7 +364,7 @@
     "name": "Barcelona Harbor on Lake Erie",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/YBjxlpDGxZE"
+        "https://www.youtube-nocookie.com/embed/BAR1A2puitI"
       ]
     },
     "languages": [],
@@ -1480,7 +1480,7 @@
     "name": "Dunedin Otago Harbour",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/lOFUCXFMFiQ"
+        "https://www.youtube-nocookie.com/embed/cdjvD_k30Fc"
       ]
     },
     "languages": [],
@@ -1769,18 +1769,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/YIkt_L2YFPY"
-      ]
-    },
-    "languages": [],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "qxGTBQBEkBVHzA",
-    "name": "Galveston Ship Channel from The Emerald",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/7hQHoZAEVOc"
       ]
     },
     "languages": [],
@@ -2116,7 +2104,7 @@
     "name": "Helsinki City & Harbor",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/LMZQ7eFhm58"
+        "https://www.youtube-nocookie.com/embed/I-fAu5oh7qM"
       ]
     },
     "languages": [],
@@ -2805,6 +2793,18 @@
     },
     "languages": [],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ss6kb7V3gjMa5f",
+    "name": "Loreto Bay & Marine Park Islands",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/pKoNgQccsZs"
+      ]
+    },
+    "languages": [],
+    "country": "mx",
     "isGeoBlocked": false
   },
   {

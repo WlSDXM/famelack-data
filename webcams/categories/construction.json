@@ -60,18 +60,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PCtyfu7L6mN1A7",
-    "name": "Arisha Terraces Construction",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/qptdlxP1ph4"
-      ]
-    },
-    "languages": [],
-    "country": "ae",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "SCMsrC75HzhVig",
     "name": "Bab Al Qasr Resort Residence 19",
     "sources": {
@@ -141,6 +129,18 @@
     },
     "languages": [],
     "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yuJzvkiVKslHgL",
+    "name": "Fort Myers Beach Pier",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/nj9jdOXXhEo"
+      ]
+    },
+    "languages": [],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -256,7 +256,7 @@
     "name": "Masdar City Construction",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/UGB1yEIpBBs"
+        "https://www.youtube-nocookie.com/embed/zv16A4xJDTU"
       ]
     },
     "languages": [],
@@ -273,18 +273,6 @@
     },
     "languages": [],
     "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "gHV381PMBEkppR",
-    "name": "Orbeli Street",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Y4G5H53X7Tw"
-      ]
-    },
-    "languages": [],
-    "country": "am",
     "isGeoBlocked": false
   },
   {
@@ -580,7 +568,7 @@
     "name": "Villa del Gavi Dubai Islands Construction",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/UiTUwnYLqi0"
+        "https://www.youtube-nocookie.com/embed/CbPs3sHd-xk"
       ]
     },
     "languages": [],
