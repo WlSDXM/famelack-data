@@ -140,20 +140,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "GYpj19hD6m2qFh",
-    "name": "California Medios TV",
-    "sources": {
-      "streams": [
-        "https://s5.mexside.net:1936/medios/medios/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qhvLdupfMqmZsq",
     "name": "Canal 5 TV Cozumel",
     "sources": {
@@ -340,11 +326,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "CrHxjo8TlGVNjG",
-    "name": "Despierta TV",
+    "nanoid": "U6XZKfdXtpKSH7",
+    "name": "De Pelicula Latin America",
     "sources": {
       "streams": [
-        "https://video2.lhdserver.es/despiertatv/live.m3u8"
+        "https://cdnbarinas.tvzamora.com/depelicula/index.m3u8"
       ]
     },
     "languages": [
@@ -354,14 +340,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aE4FdCqdzOUmGY",
-    "name": "Discovery Home & Health Latin America Panregional",
+    "nanoid": "iWW7Q8I8GfFeWz",
+    "name": "Distrito Comedia",
     "sources": {
       "streams": [
-        "https://cdnbarinas.tvzamora.com/homehealth/index.m3u8"
+        "https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8"
       ]
     },
     "languages": [
+      "eng",
       "spa"
     ],
     "country": "mx",
@@ -527,20 +514,6 @@
     "sources": {
       "streams": [
         "https://igd-it-runtime.otteravision.com/igd/it/it.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dQroYObAPsPIjO",
-    "name": "Imagen TV+",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/lizdrkDnRh0"
       ]
     },
     "languages": [
@@ -887,20 +860,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "c0t3w9rs29fRKj",
-    "name": "Tele UV",
-    "sources": {
-      "streams": [
-        "https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "arUwONnDyiIo6o",
     "name": "Tele Yucatan",
     "sources": {
@@ -937,6 +896,21 @@
       ]
     },
     "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xgYta29xvZA9y2",
+    "name": "TeleHit",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/telehit/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
       "spa"
     ],
     "country": "mx",
@@ -1070,25 +1044,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "OqUk1Slt9fsdYN",
-    "name": "Televisa Monterrey",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/WGHjS6TCPtg"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Jiv0dDh9RrbAvZ",
     "name": "Televisa Piedras Negras",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-_KaTceSle8"
+        "https://www.youtube-nocookie.com/embed/-wv3Of04WNs"
       ]
     },
     "languages": [
@@ -1173,20 +1133,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/X4RXC21svB4"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "t4d8eUUDKhV1q6",
-    "name": "Televisa Victoria",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Rki5v16LXL8"
       ]
     },
     "languages": [
@@ -1378,20 +1324,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "BCqlMDAwIJgW3B",
-    "name": "UAA TV",
-    "sources": {
-      "streams": [
-        "https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "EHXNJG9CKImTT2",
     "name": "Ultra TV Puebla",
     "sources": {
@@ -1411,20 +1343,6 @@
     "sources": {
       "streams": [
         "https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "JvGEcuMecAcih8",
-    "name": "Unison TV",
-    "sources": {
-      "streams": [
-        "https://stream.unison.mx/hls/unisontvatem.m3u8"
       ]
     },
     "languages": [

@@ -5,9 +5,6 @@
     "sources": {
       "streams": [
         "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/8AisZ5MGwlU"
       ]
     },
     "languages": [
@@ -225,20 +222,6 @@
       "spa",
       "tur",
       "zho"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "sHhwCQ0IKHJpCf",
-    "name": "BabyTV Latin America",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/babytv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -555,6 +538,21 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "S22cKhXbKTFWj2",
+    "name": "Cartoon Network HD East",
+    "sources": {
+      "streams": [
+        "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "n1fwFhAYUAT4DX",
     "name": "Cartoon Network Latin America Brazil",
     "sources": {
@@ -794,25 +792,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "RnSo801tSLVbto",
-    "name": "Discovery Kids Latin America Panregional",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "VJ5gw1qkZks4rp",
     "name": "Disney Channel: Big City Greens",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/B_5RPAixkG4"
+        "https://www.youtube-nocookie.com/embed/vU6dNVmXjAg"
       ]
     },
     "languages": [
@@ -882,7 +866,8 @@
     "name": "Disney Jr. Latin America South",
     "sources": {
       "streams": [
-        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
+        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
+        "https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8"
       ]
     },
     "languages": [
@@ -1407,13 +1392,27 @@
     "name": "Kids Land: Urdu",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/vKF6uQspznA"
+        "https://www.youtube-nocookie.com/embed/vhV12T49Cgw"
       ]
     },
     "languages": [
       "urd"
     ],
     "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0xr9dDKplwszmy",
+    "name": "Kids TV",
+    "sources": {
+      "streams": [
+        "https://origin5.mediacdn.ru/live/kidstv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -1515,20 +1514,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "e5EXvO8ucfhlsQ",
-    "name": "Leo Si Penjaga Alam",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Goei2Jla1kI"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -1819,21 +1804,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5gD9e7Md0IU8FQ",
-    "name": "Nickelodeon",
-    "sources": {
-      "streams": [
-        "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b"
-      ]
-    },
-    "languages": [
-      "pol",
-      "ukr"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "iTYbfotwsIv7iD",
     "name": "Nickelodeon",
     "sources": {
@@ -1909,20 +1879,6 @@
     "sources": {
       "streams": [
         "https://x1colegal.com/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dlSxOcHpkY3viD",
-    "name": "NickOnline Bob Esponja",
-    "sources": {
-      "streams": [
-        "https://bob.x1colegal.com/hls/stream.m3u8"
       ]
     },
     "languages": [
@@ -2202,7 +2158,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ZyGP-m7Kuto"
+        "https://www.youtube-nocookie.com/embed/ZxcPfDLGmFA"
       ]
     },
     "languages": [
@@ -2586,7 +2542,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/j1rlELNv4Vs"
+        "https://www.youtube-nocookie.com/embed/9Z45x9CvY88"
       ]
     },
     "languages": [
@@ -2600,7 +2556,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/qvHJXSXM5E4"
+        "https://www.youtube-nocookie.com/embed/fad_HOcZa_k"
       ]
     },
     "languages": [
@@ -3121,20 +3077,6 @@
       "spa"
     ],
     "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5tnyJyKLhuRZfm",
-    "name": "ZB Cartoon",
-    "sources": {
-      "streams": [
-        "https://server.zillarbarta.com/zbcatun/video.m3u8"
-      ]
-    },
-    "languages": [
-      "ben"
-    ],
-    "country": "in",
     "isGeoBlocked": false
   },
   {

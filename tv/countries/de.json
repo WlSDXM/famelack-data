@@ -499,20 +499,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6ftPsR4C1PTDrI",
-    "name": "Fluss Monster",
-    "sources": {
-      "streams": [
-        "https://rivermonstergermany-rakuten.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "cmt0eNnG0G5SGu",
     "name": "Franken Fernsehen",
     "sources": {
@@ -545,7 +531,7 @@
     "name": "Glück Auf TV - Mittel Erzgebirgs Fernsehen",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/JLFyG5N_R_Y"
+        "https://www.youtube-nocookie.com/embed/Wt3Nn7bOzfA"
       ]
     },
     "languages": [
@@ -731,7 +717,7 @@
     "name": "Kanal 9 Erzgebirge",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6nImc5InU24"
+        "https://www.youtube-nocookie.com/embed/TKARhddYOS4"
       ]
     },
     "languages": [
@@ -940,20 +926,6 @@
     ],
     "country": "de",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "4YOpv1CYox1W50",
-    "name": "Naruto Germany",
-    "sources": {
-      "streams": [
-        "https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "ZUrwxBDVVmyicG",
@@ -1864,20 +1836,6 @@
     "sources": {
       "streams": [
         "https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Dh2uUg08yXJN7u",
-    "name": "Tennis Channel Germany",
-    "sources": {
-      "streams": [
-        "https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [

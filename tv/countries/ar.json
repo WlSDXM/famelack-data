@@ -238,20 +238,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "mbc3tMycOFDjGt",
-    "name": "Canal 2 de Ushuaia",
-    "sources": {
-      "streams": [
-        "https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "DpnzXicEKSJJa1",
     "name": "Canal 2 Gualeguay",
     "sources": {
@@ -327,20 +313,6 @@
     "sources": {
       "streams": [
         "https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "HiSqdLo7Vz02nV",
-    "name": "Canal 3 Las Heras",
-    "sources": {
-      "streams": [
-        "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1069,20 +1041,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VgCWRw9yOKndDY",
-    "name": "Cronica TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/hw4uHyct4vg"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "9kZgL2i3JTnTNn",
     "name": "Cumbia Mix",
     "sources": {
@@ -1115,7 +1073,8 @@
     "name": "Disney Jr. Latin America South",
     "sources": {
       "streams": [
-        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
+        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
+        "https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8"
       ]
     },
     "languages": [
@@ -1153,6 +1112,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "wntm45mKoFnf41",
+    "name": "El Gourmet Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Y8AFU7NIgn2ZOP",
     "name": "El Gourmet South",
     "sources": {
@@ -1171,7 +1144,7 @@
     "name": "El Observador 107.9",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Q4fW-e5uaf8"
+        "https://www.youtube-nocookie.com/embed/93W71AQ_oUA"
       ]
     },
     "languages": [
@@ -1251,20 +1224,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "rvSLmYJvnwZ691",
-    "name": "El Tres TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/fbUPjIQK1QY"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "VX5kVJoRiCmbKU",
     "name": "Europa Europa",
     "sources": {
@@ -1274,6 +1233,20 @@
     },
     "languages": [
       "eng",
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MktnxFIU1yN5RA",
+    "name": "Film & Arts",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8"
+      ]
+    },
+    "languages": [
       "spa"
     ],
     "country": "ar",
@@ -1496,6 +1469,20 @@
     "sources": {
       "streams": [
         "https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xVaEKcGj3VuSQR",
+    "name": "Neox TV",
+    "sources": {
+      "streams": [
+        "https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8"
       ]
     },
     "languages": [
@@ -1745,6 +1732,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "tYDv8J7NY0ZCLo",
+    "name": "Sion TV",
+    "sources": {
+      "streams": [
+        "https://tv.streamcasthd.com:3536/live/siontvlive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "xizVh4f6gDU2kH",
     "name": "Solive TV",
     "sources": {
@@ -1875,7 +1876,7 @@
     "name": "Televisión Pública",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Dr1obrM-Mac"
+        "https://www.youtube-nocookie.com/embed/R195BnQxupc"
       ]
     },
     "languages": [
@@ -2017,20 +2018,6 @@
     "sources": {
       "streams": [
         "https://cloud.tvomix.com/URBANMIX/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "njbWsA8ODBjdM0",
-    "name": "Urbana Play 104.3 FM",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/1SdKB_BuPvs"
       ]
     },
     "languages": [

@@ -28,20 +28,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ciUS0lRhmTtePT",
-    "name": "Anzoategui TV",
-    "sources": {
-      "streams": [
-        "https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "xNO3EJp4mhTrDD",
     "name": "AS3 Sport TV",
     "sources": {
@@ -88,6 +74,7 @@
     "name": "Canal C del Zulia",
     "sources": {
       "streams": [
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
         "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
       ]
     },
@@ -103,20 +90,6 @@
     "sources": {
       "streams": [
         "https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "1GpRDoekUac7eR",
-    "name": "Canal I",
-    "sources": {
-      "streams": [
-        "https://streaming.canal-i.com/canal-i/live/master.m3u8"
       ]
     },
     "languages": [
@@ -252,6 +225,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "QQi0FMbNByIzUs",
+    "name": "LaPuraCrema Television",
+    "sources": {
+      "streams": [
+        "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "jm0NQzDK6O3XDE",
     "name": "Lara en Redes",
     "sources": {
@@ -322,11 +309,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "tbGxevqWx6uLGr",
-    "name": "Maxima TV",
+    "nanoid": "kE8N5CkT9Xc9Iu",
+    "name": "Nortena Tv",
     "sources": {
       "streams": [
-        "https://maximatv.net/hls/stream.m3u8"
+        "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8"
       ]
     },
     "languages": [
@@ -359,20 +346,6 @@
     },
     "languages": [
       "eng",
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Y5blHOrOCn0tLM",
-    "name": "Portuguesa Television",
-    "sources": {
-      "streams": [
-        "https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8"
-      ]
-    },
-    "languages": [
       "spa"
     ],
     "country": "ve",
@@ -426,20 +399,6 @@
     "sources": {
       "streams": [
         "https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Hf8hQXiCJxWSk6",
-    "name": "Somos TV",
-    "sources": {
-      "streams": [
-        "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -526,20 +485,6 @@
     "sources": {
       "streams": [
         "https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rO6eV79GxNqt7n",
-    "name": "TRT",
-    "sources": {
-      "streams": [
-        "https://vcp12.myplaytv.com/trt/trt/playlist.m3u8"
       ]
     },
     "languages": [
@@ -666,6 +611,20 @@
     "sources": {
       "streams": [
         "https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xHOfWzCkHfyam1",
+    "name": "Ve Plus Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/veplus/index.m3u8"
       ]
     },
     "languages": [

@@ -37,7 +37,7 @@
   },
   "ara": {
     "name": "Arabic",
-    "channelCount": 263
+    "channelCount": 262
   },
   "arb": {
     "name": "Standard Arabic",
@@ -77,7 +77,7 @@
   },
   "ben": {
     "name": "Bengali",
-    "channelCount": 81
+    "channelCount": 80
   },
   "bho": {
     "name": "Bhojpuri",
@@ -113,7 +113,7 @@
   },
   "ces": {
     "name": "Czech",
-    "channelCount": 28
+    "channelCount": 29
   },
   "cgg": {
     "name": "Chiga",
@@ -122,10 +122,6 @@
   "ckb": {
     "name": "Central Kurdish",
     "channelCount": 2
-  },
-  "cmn": {
-    "name": "Mandarin Chinese",
-    "channelCount": 1
   },
   "cnr": {
     "name": "Montenegrin",
@@ -137,11 +133,11 @@
   },
   "dan": {
     "name": "Danish",
-    "channelCount": 7
+    "channelCount": 6
   },
   "deu": {
     "name": "German",
-    "channelCount": 201
+    "channelCount": 198
   },
   "dgi": {
     "name": "Northern Dagara",
@@ -149,7 +145,7 @@
   },
   "div": {
     "name": "Dhivehi",
-    "channelCount": 1
+    "channelCount": 4
   },
   "dje": {
     "name": "Zarma",
@@ -161,11 +157,11 @@
   },
   "ell": {
     "name": "Greek",
-    "channelCount": 69
+    "channelCount": 70
   },
   "eng": {
     "name": "English",
-    "channelCount": 2211
+    "channelCount": 2216
   },
   "est": {
     "name": "Estonian",
@@ -185,7 +181,7 @@
   },
   "fas": {
     "name": "Persian",
-    "channelCount": 94
+    "channelCount": 95
   },
   "fil": {
     "name": "Filipino",
@@ -201,7 +197,7 @@
   },
   "fra": {
     "name": "French",
-    "channelCount": 310
+    "channelCount": 308
   },
   "fry": {
     "name": "Western Frisian",
@@ -212,7 +208,7 @@
     "channelCount": 1
   },
   "ful": {
-    "name": "Fulah",
+    "name": "Fula",
     "channelCount": 1
   },
   "gcf": {
@@ -225,7 +221,7 @@
   },
   "glg": {
     "name": "Galician",
-    "channelCount": 7
+    "channelCount": 8
   },
   "gom": {
     "name": "Goan Konkani",
@@ -244,7 +240,7 @@
     "channelCount": 1
   },
   "hat": {
-    "name": "Haitian",
+    "name": "Haitian Creole",
     "channelCount": 7
   },
   "hau": {
@@ -257,7 +253,7 @@
   },
   "hin": {
     "name": "Hindi",
-    "channelCount": 270
+    "channelCount": 268
   },
   "hmn": {
     "name": "Hmong",
@@ -293,7 +289,7 @@
   },
   "ind": {
     "name": "Indonesian",
-    "channelCount": 108
+    "channelCount": 106
   },
   "isl": {
     "name": "Icelandic",
@@ -301,7 +297,7 @@
   },
   "ita": {
     "name": "Italian",
-    "channelCount": 195
+    "channelCount": 194
   },
   "its": {
     "name": "Isekiri",
@@ -313,7 +309,7 @@
   },
   "jpn": {
     "name": "Japanese",
-    "channelCount": 36
+    "channelCount": 33
   },
   "kab": {
     "name": "Kabyle",
@@ -341,7 +337,7 @@
   },
   "khm": {
     "name": "Khmer",
-    "channelCount": 14
+    "channelCount": 13
   },
   "kin": {
     "name": "Kinyarwanda",
@@ -353,11 +349,11 @@
   },
   "kor": {
     "name": "Korean",
-    "channelCount": 83
+    "channelCount": 84
   },
   "kur": {
     "name": "Kurdish",
-    "channelCount": 25
+    "channelCount": 27
   },
   "laj": {
     "name": "Lango",
@@ -396,7 +392,7 @@
     "channelCount": 1
   },
   "lus": {
-    "name": "Lushai",
+    "name": "Mizo",
     "channelCount": 1
   },
   "mai": {
@@ -409,7 +405,7 @@
   },
   "mar": {
     "name": "Marathi",
-    "channelCount": 23
+    "channelCount": 22
   },
   "mkd": {
     "name": "Macedonian",
@@ -432,7 +428,7 @@
     "channelCount": 2
   },
   "mri": {
-    "name": "Maori",
+    "name": "Māori",
     "channelCount": 2
   },
   "msa": {
@@ -453,7 +449,7 @@
   },
   "nld": {
     "name": "Dutch",
-    "channelCount": 120
+    "channelCount": 121
   },
   "nor": {
     "name": "Norwegian",
@@ -480,20 +476,20 @@
     "channelCount": 1
   },
   "pan": {
-    "name": "Panjabi",
+    "name": "Punjabi",
     "channelCount": 60
   },
   "pap": {
     "name": "Papiamento",
-    "channelCount": 14
+    "channelCount": 15
   },
   "pol": {
     "name": "Polish",
-    "channelCount": 56
+    "channelCount": 55
   },
   "por": {
     "name": "Portuguese",
-    "channelCount": 188
+    "channelCount": 183
   },
   "prd": {
     "name": "Dari",
@@ -517,11 +513,11 @@
   },
   "ron": {
     "name": "Romanian",
-    "channelCount": 124
+    "channelCount": 125
   },
   "rus": {
     "name": "Russian",
-    "channelCount": 322
+    "channelCount": 317
   },
   "sah": {
     "name": "Yakut",
@@ -569,19 +565,19 @@
   },
   "som": {
     "name": "Somali",
-    "channelCount": 3
+    "channelCount": 4
   },
   "spa": {
     "name": "Spanish",
-    "channelCount": 1500
+    "channelCount": 1460
   },
   "sqi": {
     "name": "Albanian",
-    "channelCount": 18
+    "channelCount": 19
   },
   "srp": {
     "name": "Serbian",
-    "channelCount": 21
+    "channelCount": 22
   },
   "ssw": {
     "name": "Swati",
@@ -609,7 +605,7 @@
   },
   "tam": {
     "name": "Tamil",
-    "channelCount": 91
+    "channelCount": 89
   },
   "taq": {
     "name": "Tamasheq",
@@ -625,11 +621,11 @@
   },
   "tgl": {
     "name": "Tagalog",
-    "channelCount": 18
+    "channelCount": 17
   },
   "tha": {
     "name": "Thai",
-    "channelCount": 55
+    "channelCount": 54
   },
   "tig": {
     "name": "Tigre",
@@ -661,14 +657,14 @@
   },
   "tur": {
     "name": "Turkish",
-    "channelCount": 171
+    "channelCount": 165
   },
   "tzm": {
     "name": "Central Atlas Tamazight",
     "channelCount": 1
   },
   "uig": {
-    "name": "Uighur",
+    "name": "Uyghur",
     "channelCount": 1
   },
   "ukr": {
@@ -677,11 +673,11 @@
   },
   "und": {
     "name": "Undetermined",
-    "channelCount": 6
+    "channelCount": 5
   },
   "urd": {
     "name": "Urdu",
-    "channelCount": 62
+    "channelCount": 60
   },
   "uzb": {
     "name": "Uzbek",
@@ -693,7 +689,7 @@
   },
   "vie": {
     "name": "Vietnamese",
-    "channelCount": 76
+    "channelCount": 80
   },
   "wol": {
     "name": "Wolof",
@@ -716,12 +712,12 @@
     "channelCount": 1
   },
   "yue": {
-    "name": "Yue Chinese",
+    "name": "Cantonese",
     "channelCount": 1
   },
   "zho": {
     "name": "Chinese",
-    "channelCount": 120
+    "channelCount": 121
   },
   "zul": {
     "name": "Zulu",
@@ -732,7 +728,7 @@
     "channelCount": 21
   },
   "zza": {
-    "name": "Dimili",
+    "name": "Zaza",
     "channelCount": 4
   }
 }

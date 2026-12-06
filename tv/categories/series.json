@@ -72,6 +72,48 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "0MdxSYXdF0rrQG",
+    "name": "Adult Swim Black Jesus",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "5BhIWmIcoGXS6l",
+    "name": "Adult Swim The Eric Andre Show",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "g8x6W41eiM9SYE",
+    "name": "Adult Swim Your Pretty Face Is Going To Hell",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "mDm8G0VbiW7Zb2",
     "name": "Always Funny Videos",
     "sources": {
@@ -91,7 +133,8 @@
     "name": "AMC Series Latin America",
     "sources": {
       "streams": [
-        "https://streaming.onnethn.com/AMC/playlist.m3u8"
+        "https://streaming.onnethn.com/AMC/playlist.m3u8",
+        "https://cdnbarinas.tvzamora.com/amcseries/index.m3u8"
       ]
     },
     "languages": [
@@ -308,7 +351,7 @@
     "name": "Cops",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/RECGWMwF_aQ"
+        "https://www.youtube-nocookie.com/embed/-gb5R2FNXdc"
       ]
     },
     "languages": [
@@ -1048,20 +1091,6 @@
       "srp"
     ],
     "country": "rs",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "R193ToXFYYRnV4",
-    "name": "Serie Max",
-    "sources": {
-      "streams": [
-        "https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "ci",
     "isGeoBlocked": false
   },
   {
