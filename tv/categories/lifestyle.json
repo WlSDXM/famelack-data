@@ -116,6 +116,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "zv14uE2RmNcbXF",
+    "name": "Beautyz",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "hK4d6FyDr9ofcK",
     "name": "Better Health TV",
     "sources": {
@@ -470,6 +484,20 @@
       "fra"
     ],
     "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "At37Dsvj2y6fRV",
+    "name": "HGTV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/gZUDaSmie_k"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {

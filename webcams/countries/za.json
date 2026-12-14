@@ -232,7 +232,7 @@
     "name": "Muizenberg Beach",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/JkK8vMtHo24"
+        "https://www.youtube-nocookie.com/embed/UW_FLGAy6sY"
       ]
     },
     "languages": [],
@@ -305,18 +305,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/NapztoCaKFY"
-      ]
-    },
-    "languages": [],
-    "country": "za",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "K0S3BkObZdALbv",
-    "name": "Owl Spring, Pretoria",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/TCnmaoaLaF0"
       ]
     },
     "languages": [],
@@ -492,18 +480,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "8OpZP3HMEOMqnY",
-    "name": "Southbroom Beach View",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/uFAQl1LpC7M"
-      ]
-    },
-    "languages": [],
-    "country": "za",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "E39OMiktcpkH1S",
     "name": "Stony Point Penguin Colony",
     "sources": {
@@ -533,18 +509,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/m7UshzJT7DU"
-      ]
-    },
-    "languages": [],
-    "country": "za",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2KbEQ8ePBQ2rdT",
-    "name": "Table Mountain, Cape Town",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/jOqASqt3vVI"
       ]
     },
     "languages": [],

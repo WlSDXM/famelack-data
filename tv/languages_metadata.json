@@ -1,4 +1,9 @@
 {
+  "aar": {
+    "name": "Afar",
+    "nativeName": "Qafár af",
+    "channelCount": 1
+  },
   "abk": {
     "name": "Abkhazian",
     "nativeName": "Аԥсшәа",
@@ -42,7 +47,7 @@
   "ara": {
     "name": "Arabic",
     "nativeName": "العربية",
-    "channelCount": 260
+    "channelCount": 264
   },
   "arb": {
     "name": "Standard Arabic",
@@ -72,7 +77,7 @@
   "aze": {
     "name": "Azerbaijani",
     "nativeName": "Azərbaycan",
-    "channelCount": 27
+    "channelCount": 28
   },
   "bak": {
     "name": "Bashkir",
@@ -107,12 +112,12 @@
   "bul": {
     "name": "Bulgarian",
     "nativeName": "Български",
-    "channelCount": 26
+    "channelCount": 25
   },
   "cat": {
     "name": "Catalan",
     "nativeName": "Català",
-    "channelCount": 37
+    "channelCount": 35
   },
   "ceb": {
     "name": "Cebuano",
@@ -134,6 +139,11 @@
     "nativeName": "کوردیی ناوەندی",
     "channelCount": 2
   },
+  "cmn": {
+    "name": "Mandarin Chinese",
+    "nativeName": "中文",
+    "channelCount": 1
+  },
   "cnr": {
     "name": "Montenegrin",
     "nativeName": "Crnogorski",
@@ -152,7 +162,7 @@
   "deu": {
     "name": "German",
     "nativeName": "Deutsch",
-    "channelCount": 190
+    "channelCount": 194
   },
   "div": {
     "name": "Dhivehi",
@@ -167,12 +177,12 @@
   "ell": {
     "name": "Greek",
     "nativeName": "Ελληνικά",
-    "channelCount": 69
+    "channelCount": 70
   },
   "eng": {
     "name": "English",
     "nativeName": "English",
-    "channelCount": 2182
+    "channelCount": 2206
   },
   "est": {
     "name": "Estonian",
@@ -217,7 +227,7 @@
   "fra": {
     "name": "French",
     "nativeName": "Français",
-    "channelCount": 297
+    "channelCount": 311
   },
   "fry": {
     "name": "Western Frisian",
@@ -262,7 +272,7 @@
   "hat": {
     "name": "Haitian Creole",
     "nativeName": "Kreyòl ayisyen",
-    "channelCount": 7
+    "channelCount": 9
   },
   "hau": {
     "name": "Hausa",
@@ -272,7 +282,7 @@
   "heb": {
     "name": "Hebrew",
     "nativeName": "עברית",
-    "channelCount": 37
+    "channelCount": 49
   },
   "hin": {
     "name": "Hindi",
@@ -322,7 +332,7 @@
   "ind": {
     "name": "Indonesian",
     "nativeName": "Bahasa Indonesia",
-    "channelCount": 103
+    "channelCount": 93
   },
   "isl": {
     "name": "Icelandic",
@@ -332,7 +342,7 @@
   "ita": {
     "name": "Italian",
     "nativeName": "Italiano",
-    "channelCount": 192
+    "channelCount": 191
   },
   "its": {
     "name": "Isekiri",
@@ -347,7 +357,7 @@
   "jpn": {
     "name": "Japanese",
     "nativeName": "日本語",
-    "channelCount": 33
+    "channelCount": 35
   },
   "kab": {
     "name": "Kabyle",
@@ -362,7 +372,7 @@
   "kan": {
     "name": "Kannada",
     "nativeName": "ಕನ್ನಡ",
-    "channelCount": 26
+    "channelCount": 27
   },
   "kat": {
     "name": "Georgian",
@@ -382,7 +392,7 @@
   "khm": {
     "name": "Khmer",
     "nativeName": "ខ្មែរ",
-    "channelCount": 16
+    "channelCount": 17
   },
   "kin": {
     "name": "Kinyarwanda",
@@ -397,7 +407,7 @@
   "kor": {
     "name": "Korean",
     "nativeName": "한국어",
-    "channelCount": 81
+    "channelCount": 82
   },
   "kur": {
     "name": "Kurdish",
@@ -412,7 +422,7 @@
   "lao": {
     "name": "Lao",
     "nativeName": "ລາວ",
-    "channelCount": 5
+    "channelCount": 4
   },
   "lav": {
     "name": "Latvian",
@@ -452,12 +462,12 @@
   "mal": {
     "name": "Malayalam",
     "nativeName": "മലയാളം",
-    "channelCount": 64
+    "channelCount": 63
   },
   "mar": {
     "name": "Marathi",
     "nativeName": "मराठी",
-    "channelCount": 23
+    "channelCount": 22
   },
   "mkd": {
     "name": "Macedonian",
@@ -557,12 +567,12 @@
   "pol": {
     "name": "Polish",
     "nativeName": "Polski",
-    "channelCount": 51
+    "channelCount": 53
   },
   "por": {
     "name": "Portuguese",
     "nativeName": "Português",
-    "channelCount": 183
+    "channelCount": 187
   },
   "prd": {
     "name": "Dari",
@@ -587,12 +597,17 @@
   "ron": {
     "name": "Romanian",
     "nativeName": "Română",
-    "channelCount": 121
+    "channelCount": 120
+  },
+  "run": {
+    "name": "Rundi",
+    "nativeName": "Ikirundi",
+    "channelCount": 1
   },
   "rus": {
     "name": "Russian",
     "nativeName": "Русский",
-    "channelCount": 294
+    "channelCount": 295
   },
   "sah": {
     "name": "Yakut",
@@ -632,7 +647,7 @@
   "sin": {
     "name": "Sinhala",
     "nativeName": "සිංහල",
-    "channelCount": 12
+    "channelCount": 13
   },
   "slk": {
     "name": "Slovak",
@@ -647,17 +662,17 @@
   "snd": {
     "name": "Sindhi",
     "nativeName": "سنڌي",
-    "channelCount": 2
+    "channelCount": 3
   },
   "som": {
     "name": "Somali",
     "nativeName": "Soomaali",
-    "channelCount": 3
+    "channelCount": 4
   },
   "spa": {
     "name": "Spanish",
     "nativeName": "Español",
-    "channelCount": 1510
+    "channelCount": 1547
   },
   "sqi": {
     "name": "Albanian",
@@ -667,7 +682,7 @@
   "srp": {
     "name": "Serbian",
     "nativeName": "Српски",
-    "channelCount": 22
+    "channelCount": 20
   },
   "ssw": {
     "name": "Swati",
@@ -682,7 +697,7 @@
   "swa": {
     "name": "Swahili",
     "nativeName": "Kiswahili",
-    "channelCount": 6
+    "channelCount": 5
   },
   "swe": {
     "name": "Swedish",
@@ -692,7 +707,7 @@
   "tam": {
     "name": "Tamil",
     "nativeName": "தமிழ்",
-    "channelCount": 89
+    "channelCount": 87
   },
   "taq": {
     "name": "Tamasheq",
@@ -757,7 +772,7 @@
   "tur": {
     "name": "Turkish",
     "nativeName": "Türkçe",
-    "channelCount": 174
+    "channelCount": 179
   },
   "tzm": {
     "name": "Central Atlas Tamazight",
@@ -772,7 +787,7 @@
   "ukr": {
     "name": "Ukrainian",
     "nativeName": "Українська",
-    "channelCount": 45
+    "channelCount": 44
   },
   "und": {
     "name": "Undetermined",
@@ -782,7 +797,7 @@
   "urd": {
     "name": "Urdu",
     "nativeName": "اردو",
-    "channelCount": 62
+    "channelCount": 63
   },
   "uzb": {
     "name": "Uzbek",
@@ -797,7 +812,7 @@
   "vie": {
     "name": "Vietnamese",
     "nativeName": "Tiếng Việt",
-    "channelCount": 82
+    "channelCount": 81
   },
   "wol": {
     "name": "Wolof",
@@ -832,7 +847,7 @@
   "zho": {
     "name": "Chinese",
     "nativeName": "中文",
-    "channelCount": 118
+    "channelCount": 119
   },
   "zul": {
     "name": "Zulu",

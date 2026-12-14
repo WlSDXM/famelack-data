@@ -224,20 +224,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QtyIEE9DZnKUAu",
-    "name": "Canal 17 RTVD",
-    "sources": {
-      "streams": [
-        "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "PyAG3RXQChc3Tl",
     "name": "Canal 70",
     "sources": {
@@ -636,20 +622,6 @@
     "sources": {
       "streams": [
         "https://soportedvb.click:3620/live/deultimominutomedialive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Wxf1OrLlT4Y7mE",
-    "name": "Del Pueblo TV",
-    "sources": {
-      "streams": [
-        "https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8"
       ]
     },
     "languages": [
@@ -1235,11 +1207,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "CH0OBldtzqtjEK",
-    "name": "Mega Cine TV",
+    "nanoid": "Dh1GjkJ8Qo0h7C",
+    "name": "Marla Vision",
     "sources": {
       "streams": [
-        "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8"
+        "https://soportedvb.click:3877/live/merlavisionlive.m3u8"
       ]
     },
     "languages": [
@@ -1249,11 +1221,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "e4kfijsQ6LLBlM",
-    "name": "MegaVision TV",
+    "nanoid": "CH0OBldtzqtjEK",
+    "name": "Mega Cine TV",
     "sources": {
       "streams": [
-        "https://server2grupocam.com/megavision/MV/playlist.m3u8"
+        "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1408,20 +1380,6 @@
     "sources": {
       "streams": [
         "https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eisG5IOoOE3Yjq",
-    "name": "Onda TV",
-    "sources": {
-      "streams": [
-        "https://cnn.hostlagarto.com/ondatv/index.m3u8"
       ]
     },
     "languages": [
@@ -1586,11 +1544,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "LH8gNIRkaTHoK9",
-    "name": "Romana TV Canal 42",
+    "nanoid": "3lIvXHDiZafxDS",
+    "name": "Rocavision TV",
     "sources": {
       "streams": [
-        "https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8"
+        "https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8"
       ]
     },
     "languages": [
@@ -1600,11 +1558,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "bgq91Sv8p4pP0P",
-    "name": "San Isidro TV",
+    "nanoid": "LH8gNIRkaTHoK9",
+    "name": "Romana TV Canal 42",
     "sources": {
       "streams": [
-        "https://5790d294af2dc.streamlock.net/expresooriental/expresooriental/playlist.m3u8"
+        "https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8"
       ]
     },
     "languages": [
@@ -1922,6 +1880,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "hfNTY4TAa4g2Tw",
+    "name": "Telecontacto",
+    "sources": {
+      "streams": [
+        "https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "KHvPrvdiH4PJdL",
     "name": "Telemax",
     "sources": {
@@ -2194,6 +2166,20 @@
     "sources": {
       "streams": [
         "https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PqhSs4QgiYSTPX",
+    "name": "TV Exitos",
+    "sources": {
+      "streams": [
+        "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8"
       ]
     },
     "languages": [

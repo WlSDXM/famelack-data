@@ -820,6 +820,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Lk2MXbqIFnMEMM",
+    "name": "City Eden Classic Music",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/47400/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "gUswhqxHZdKrP1",
     "name": "City Eden KinoAction",
     "sources": {
@@ -2747,6 +2761,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "6LPOsj4meN6QE4",
+    "name": "Smotrim 100% Serial",
+    "sources": {
+      "streams": [
+        "https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "TvZoRyqMQXK4zU",
     "name": "Smotrim 100% Talk-show",
     "sources": {
@@ -2852,20 +2880,6 @@
     "sources": {
       "streams": [
         "https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4fSWekqVzO4BQS",
-    "name": "Strana FM",
-    "sources": {
-      "streams": [
-        "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8"
       ]
     },
     "languages": [

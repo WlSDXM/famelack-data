@@ -60,6 +60,18 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "dm2YQd2wULpQDN",
+    "name": "Hotel Margaret Porat",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/MAef2RgpwRQ"
+      ]
+    },
+    "languages": [],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Ypqe1GKDeRvAXv",
     "name": "Hvar Marina & Pakleni Islands",
     "sources": {
@@ -76,7 +88,7 @@
     "name": "Kamenjak Polje Bay",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ZUAMC7nZDfA"
+        "https://www.youtube-nocookie.com/embed/4pZ_HClsmdA"
       ]
     },
     "languages": [],
@@ -149,6 +161,30 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/_bL57lP8Gq8"
+      ]
+    },
+    "languages": [],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6wRogdTKsqJ9r6",
+    "name": "Malinska Harbour",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Q-EG3WLFXhU"
+      ]
+    },
+    "languages": [],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rLQ2xtJYToGnQo",
+    "name": "Malinska Marina",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/52UwrvPa7AE"
       ]
     },
     "languages": [],

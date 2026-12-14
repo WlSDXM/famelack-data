@@ -48,18 +48,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TtL6jdP5OOzzbZ",
-    "name": "Angostura Reservoir Marina & Foothills",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/oWM8Xo9TLXY"
-      ]
-    },
-    "languages": [],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "h8YF3cwoJkIzrk",
     "name": "Appare Boat",
     "sources": {
@@ -196,7 +184,7 @@
     "name": "Chicago Lakefront",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/X9bCNJdE9hE"
+        "https://www.youtube-nocookie.com/embed/HLoBNNjjp9I"
       ]
     },
     "languages": [],
@@ -412,7 +400,7 @@
     "name": "La Crosse City",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/f-R3EH9KkPs"
+        "https://www.youtube-nocookie.com/embed/7b1jhjiJY-I"
       ]
     },
     "languages": [],
@@ -628,7 +616,7 @@
     "name": "Lake Ohrid from Cuba Libre Beach",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dDL60dH6oUw"
+        "https://www.youtube-nocookie.com/embed/KXME6F1i5QA"
       ]
     },
     "languages": [],
@@ -1048,7 +1036,7 @@
     "name": "Ohrid Info TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/NPZz6aA9SFw"
+        "https://www.youtube-nocookie.com/embed/TUDG77MFQKo"
       ]
     },
     "languages": [],
@@ -1060,7 +1048,7 @@
     "name": "Ohrid Waterfront, Lake Ohrid",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/pAeZa8cehmg"
+        "https://www.youtube-nocookie.com/embed/dDfN6dbf-Gs"
       ]
     },
     "languages": [],
@@ -1421,30 +1409,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/fxxrpMphW8c"
-      ]
-    },
-    "languages": [],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KIXJG5xMwow84v",
-    "name": "Trpejca, Lake Ohrid",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/FNykfeoCcJ4"
-      ]
-    },
-    "languages": [],
-    "country": "mk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "edu9KSxWZl3IEi",
-    "name": "UW Lake Washington View",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/NCzKkn0wD30"
       ]
     },
     "languages": [],

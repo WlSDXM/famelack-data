@@ -856,7 +856,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/AWLtbOF3V60"
+        "https://www.youtube-nocookie.com/embed/RkBIHgLQqPQ"
       ]
     },
     "languages": [
@@ -877,6 +877,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Yx7Z2kDW9cZ2D1",
+    "name": "Quantum",
+    "sources": {
+      "streams": [
+        "https://cdn.kift.live/live/quantumtvla/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "sv",
     "isGeoBlocked": false
   },
   {
@@ -915,20 +929,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/s4qIdyuvh30"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Kfvf3u3DJLtcM5",
-    "name": "Shaun the Sheep Official",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/k6rlawTahXo"
       ]
     },
     "languages": [

@@ -12,18 +12,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gWJpvrwv2nPg9C",
-    "name": "Acapulco Bay Skyline Panorama",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/0pxfLMdlIHA"
-      ]
-    },
-    "languages": [],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "9E82MTiT5HR3ow",
     "name": "Ainan Mishō Bay",
     "sources": {
@@ -2308,7 +2296,7 @@
     "name": "Le Morne",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/pyGE0zENxKM"
+        "https://www.youtube-nocookie.com/embed/sYUA5cZfb2Y"
       ]
     },
     "languages": [],
@@ -2493,18 +2481,6 @@
     },
     "languages": [],
     "country": "pt",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "W5hxntEzVYwB9X",
-    "name": "Littleton View toward Franconia Notch",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/T7YOHk9wGIg"
-      ]
-    },
-    "languages": [],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -3832,7 +3808,7 @@
     "name": "Paraibuna Railway",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/XnWlh7vwsGc"
+        "https://www.youtube-nocookie.com/embed/Zg92LjLX1F8"
       ]
     },
     "languages": [],
@@ -4060,7 +4036,7 @@
     "name": "Port d'Andratx La Mola",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/jnC6rcsFJjQ"
+        "https://www.youtube-nocookie.com/embed/5rxQH4q7vRs"
       ]
     },
     "languages": [],
@@ -4204,7 +4180,7 @@
     "name": "Rieti Historic Center",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/4e1YngH-Vn0"
+        "https://www.youtube-nocookie.com/embed/bPaxglWJNBw"
       ]
     },
     "languages": [],
@@ -4353,6 +4329,18 @@
     },
     "languages": [],
     "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dvgJf82Hur9XYE",
+    "name": "San Carlos Marina and Red Hills",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/QjZZKVsb2rY"
+      ]
+    },
+    "languages": [],
+    "country": "mx",
     "isGeoBlocked": false
   },
   {
@@ -4612,7 +4600,7 @@
     "name": "Sheridan Tower",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/0UntAhVfr28"
+        "https://www.youtube-nocookie.com/embed/iqMYy_bkuhI"
       ]
     },
     "languages": [],
@@ -4684,7 +4672,7 @@
     "name": "Skimore Kongsberg",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-WkH_DfA8Q4"
+        "https://www.youtube-nocookie.com/embed/dDZs59noUws"
       ]
     },
     "languages": [],
@@ -5020,7 +5008,7 @@
     "name": "St. John's Harbour",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/W1dKsTlkxsk"
+        "https://www.youtube-nocookie.com/embed/rNefWXPZHCo"
       ]
     },
     "languages": [],
@@ -5592,18 +5580,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DVgHukB6ZgVM2s",
-    "name": "Uruapan Panoramic City View",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/5gXEBCCTQC8"
-      ]
-    },
-    "languages": [],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "xez197EZKGxp0M",
     "name": "Ushuaia City Center",
     "sources": {
@@ -5632,7 +5608,7 @@
     "name": "Val d'Isère",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PW4Ml99ZOaw"
+        "https://www.youtube-nocookie.com/embed/tUGqFI8Wwds"
       ]
     },
     "languages": [],

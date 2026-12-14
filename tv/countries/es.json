@@ -1066,16 +1066,15 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "CuPJ7DXi3sDSGh",
-    "name": "Esport3 Originals",
+    "nanoid": "vBQYI4XuRuNh2P",
+    "name": "Estepona Television",
     "sources": {
       "streams": [
-        "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-        "https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8"
+        "https://cloudvideo.servers10.com:8081/8022/index.m3u8"
       ]
     },
     "languages": [
-      "cat"
+      "spa"
     ],
     "country": "es",
     "isGeoBlocked": false
@@ -1185,20 +1184,6 @@
     "sources": {
       "streams": [
         "https://streaming004.gestec-video.com/hls/FTV.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Eo1vulLgYuXlO9",
-    "name": "Fuerteventura TV",
-    "sources": {
-      "streams": [
-        "https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8"
       ]
     },
     "languages": [
@@ -1339,20 +1324,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/ErraEILevPE"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "GHi6V9VFxBsZxp",
-    "name": "Lancelot TV",
-    "sources": {
-      "streams": [
-        "https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8"
       ]
     },
     "languages": [
@@ -1545,20 +1516,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ncjLrHya3asM8h",
-    "name": "Oizmendi Telebista",
-    "sources": {
-      "streams": [
-        "https://zuzenean.oizmendi.eus/hls/z.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "9dhga7gK9KijdY",
     "name": "Onda Algeciras",
     "sources": {
@@ -1624,6 +1581,20 @@
     },
     "languages": [
       "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MBXc78WctcBqtJ",
+    "name": "POP World TV",
+    "sources": {
+      "streams": [
+        "https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "es",
     "isGeoBlocked": false
@@ -1968,6 +1939,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "whwil7KthXJUyX",
+    "name": "TBN Espana",
+    "sources": {
+      "streams": [
+        "https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "b24A1jV7k128FA",
     "name": "TEF",
     "sources": {
@@ -1991,7 +1976,7 @@
       ]
     },
     "languages": [
-      "eng"
+      "spa"
     ],
     "country": "es",
     "isGeoBlocked": false
@@ -2603,39 +2588,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "IQrnnNNldjOCl4",
-    "name": "XPTV US",
-    "sources": {
-      "streams": [
-        "https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "OyFemiSp7sx4JI",
     "name": "XPTV1",
     "sources": {
       "streams": [
         "https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "XhN7WumhsQidL3",
-    "name": "XPTV2",
-    "sources": {
-      "streams": [
-        "https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8"
       ]
     },
     "languages": [

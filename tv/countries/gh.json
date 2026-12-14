@@ -1,5 +1,19 @@
 [
   {
+    "nanoid": "zv2UQ2zMvKk0XR",
+    "name": "Adinkra TV",
+    "sources": {
+      "streams": [
+        "https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "gh",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "BA9iVpakjBBwDS",
     "name": "Adom TV",
     "sources": {
@@ -74,7 +88,21 @@
     "name": "JoyNews",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/MHFpXY4d_LI"
+        "https://www.youtube-nocookie.com/embed/39jG_jJlCS0"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "gh",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GTw4JTCVA4wCPE",
+    "name": "Lixdof TV",
+    "sources": {
+      "streams": [
+        "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8"
       ]
     },
     "languages": [
@@ -89,6 +117,20 @@
     "sources": {
       "streams": [
         "https://playlist.dacast.com/live/a72117af-d78e-7ffe-7c12-1af6cd4a8483-live-42172a86-494b-a866-498f-dbaff4b5e3c0/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "gh",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BxmKon0ZujiiDI",
+    "name": "Resurrection TV",
+    "sources": {
+      "streams": [
+        "https://1681360479.rsc.cdn77.org/1681360479/index.m3u8"
       ]
     },
     "languages": [

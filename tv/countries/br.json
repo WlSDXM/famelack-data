@@ -1,19 +1,5 @@
 [
   {
-    "nanoid": "aKKZkEC54PsysO",
-    "name": "+MaisUm",
-    "sources": {
-      "streams": [
-        "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "rtbi6hxyaPNSIn",
     "name": "1001 Noites",
     "sources": {
@@ -348,6 +334,20 @@
     "sources": {
       "streams": [
         "https://stmv1.srvif.com/classique/classique/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DqexB6yaP4LscU",
+    "name": "CNN Brasil",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/kNvYRffmb2Q"
       ]
     },
     "languages": [
@@ -797,11 +797,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "TTOE5JAF2dsOwo",
+    "name": "O Dia TV",
+    "sources": {
+      "streams": [
+        "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "2SkwDt1DzEdQq9",
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/oNDaEVgTlek"
+        "https://www.youtube-nocookie.com/embed/SDuFvDIxL3M"
       ]
     },
     "languages": [
@@ -829,7 +843,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/AWLtbOF3V60"
+        "https://www.youtube-nocookie.com/embed/RkBIHgLQqPQ"
       ]
     },
     "languages": [
@@ -930,7 +944,7 @@
         "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/KPQ_q-S1zIc"
+        "https://www.youtube-nocookie.com/embed/4j0vuEBFNWg"
       ]
     },
     "languages": [
@@ -1109,6 +1123,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "O8tFJhKTZ0GylR",
+    "name": "Santa Cruz Feira Digital",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/GSPqr3bkJCI"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "iHsfcZXYEPAKKO",
     "name": "Santuário Nacional de Aparecida",
     "sources": {
@@ -1143,6 +1171,34 @@
     "sources": {
       "streams": [
         "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AirKXuG95kE7xD",
+    "name": "SBT Rio",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/oHtkGasbDMU"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RSNMIqz61yHtc6",
+    "name": "SBT RS",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/OluUaYQ-j6M"
       ]
     },
     "languages": [
@@ -1199,20 +1255,6 @@
     "sources": {
       "streams": [
         "https://live.tcm10.com.br/tcm10hd/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Vb5UmL3kI10ppP",
-    "name": "Tooncast Brasil",
-    "sources": {
-      "streams": [
-        "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1309,11 +1351,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "pP6SnedE0hiHpP",
+    "name": "TV Arapuan",
+    "sources": {
+      "streams": [
+        "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "qIar6axvqjptwG",
     "name": "TV Assembleia Minas Gerais",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/qtagQcjlbks"
+        "https://www.youtube-nocookie.com/embed/PpaWPfUmPp8"
       ]
     },
     "languages": [
@@ -1777,6 +1833,20 @@
     "sources": {
       "streams": [
         "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Apy4C6DTjAR2zf",
+    "name": "TV Tambaú",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/VuitBraCW6A"
       ]
     },
     "languages": [

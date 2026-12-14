@@ -1,17 +1,5 @@
 [
   {
-    "nanoid": "gWJpvrwv2nPg9C",
-    "name": "Acapulco Bay Skyline Panorama",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/0pxfLMdlIHA"
-      ]
-    },
-    "languages": [],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Feeq4HU6W3QT1n",
     "name": "Acapulco Marina & Santa Lucía Bay",
     "sources": {
@@ -88,7 +76,7 @@
     "name": "Ala Moana Beach & Magic Island",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/XvLXvSJBQsQ"
+        "https://www.youtube-nocookie.com/embed/OdnVRbnHF2w"
       ]
     },
     "languages": [],
@@ -213,18 +201,6 @@
     },
     "languages": [],
     "country": "tw",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "TtL6jdP5OOzzbZ",
-    "name": "Angostura Reservoir Marina & Foothills",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/oWM8Xo9TLXY"
-      ]
-    },
-    "languages": [],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -381,6 +357,18 @@
     },
     "languages": [],
     "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "X4l4KAHzeF7CI2",
+    "name": "Batsi Port, Island of Andros",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/I1pFzh2QhBk"
+      ]
+    },
+    "languages": [],
+    "country": "gr",
     "isGeoBlocked": false
   },
   {
@@ -1192,7 +1180,7 @@
     "name": "Delta Yacht",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/5c37u8e5_cc"
+        "https://www.youtube-nocookie.com/embed/44tE1UjkChY"
       ]
     },
     "languages": [],
@@ -1444,7 +1432,7 @@
     "name": "Dunedin Otago Harbour",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Bw-RRVKfbS4"
+        "https://www.youtube-nocookie.com/embed/FWaAo2vVkJU"
       ]
     },
     "languages": [],
@@ -1528,7 +1516,7 @@
     "name": "El Quisco Fishing Harbor",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/v4GRrUus3cs"
+        "https://www.youtube-nocookie.com/embed/MK6QY4DAkJk"
       ]
     },
     "languages": [],
@@ -1912,7 +1900,7 @@
     "name": "Hakodate Station Streetcar & City View",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/84jAXILN5E4"
+        "https://www.youtube-nocookie.com/embed/5TlV9SPibac"
       ]
     },
     "languages": [],
@@ -2148,6 +2136,18 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "dm2YQd2wULpQDN",
+    "name": "Hotel Margaret Porat",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/MAef2RgpwRQ"
+      ]
+    },
+    "languages": [],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "7vSNOdHIPe9jup",
     "name": "Hotelletje de Veerman, Vlieland",
     "sources": {
@@ -2308,7 +2308,7 @@
     "name": "Kamenjak Polje Bay",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ZUAMC7nZDfA"
+        "https://www.youtube-nocookie.com/embed/4pZ_HClsmdA"
       ]
     },
     "languages": [],
@@ -2784,18 +2784,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "If5QWB4lT23xzC",
-    "name": "Madeline Island Yacht Club",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/CzoaZyGqUsE"
-      ]
-    },
-    "languages": [],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "dvVIw0yJOa642H",
     "name": "Maisaka Fishing Port, Lake Hamana",
     "sources": {
@@ -2805,6 +2793,30 @@
     },
     "languages": [],
     "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6wRogdTKsqJ9r6",
+    "name": "Malinska Harbour",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Q-EG3WLFXhU"
+      ]
+    },
+    "languages": [],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rLQ2xtJYToGnQo",
+    "name": "Malinska Marina",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/52UwrvPa7AE"
+      ]
+    },
+    "languages": [],
+    "country": "hr",
     "isGeoBlocked": false
   },
   {
@@ -2892,18 +2904,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "JCW7P2toUFhPz6",
-    "name": "Mattakeese Wharf, Barnstable Harbor",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/cCg-J04fSuQ"
-      ]
-    },
-    "languages": [],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vd1dd4UJ6HTlzq",
     "name": "McLear’s Cottage Colony, Black Lake",
     "sources": {
@@ -2944,7 +2944,7 @@
     "name": "Mejillones",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/CcbPOnfTaAg"
+        "https://www.youtube-nocookie.com/embed/sY-JbCjYKxk"
       ]
     },
     "languages": [],
@@ -3244,7 +3244,7 @@
     "name": "New London Railyard and Harbor View",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dKI_sYiiY7Y"
+        "https://www.youtube-nocookie.com/embed/c6P0_rRyisE"
       ]
     },
     "languages": [],
@@ -3456,6 +3456,18 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "DDJkcwO9nnNwaF",
+    "name": "Otago Shag Sumpter Wharf Ōamaru",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/9qUCM-YjMTg"
+      ]
+    },
+    "languages": [],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "vUkNsEwm21BwcN",
     "name": "Otsu Port, Lake Biwa",
     "sources": {
@@ -3652,7 +3664,7 @@
     "name": "Port d'Andratx La Mola",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/jnC6rcsFJjQ"
+        "https://www.youtube-nocookie.com/embed/5rxQH4q7vRs"
       ]
     },
     "languages": [],
@@ -3669,18 +3681,6 @@
     },
     "languages": [],
     "country": "bl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ofV8ScTIQbjGDN",
-    "name": "Port Isaac",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/D38HQbFbMzs"
-      ]
-    },
-    "languages": [],
-    "country": "uk",
     "isGeoBlocked": false
   },
   {
@@ -3784,7 +3784,7 @@
     "name": "Port of IJmuiden",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/alAbemKicjM"
+        "https://www.youtube-nocookie.com/embed/SB3pTUIyTRs"
       ]
     },
     "languages": [],
@@ -3820,7 +3820,7 @@
     "name": "Port of Machico Marina & Bay",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/deKoS3UnrcA"
+        "https://www.youtube-nocookie.com/embed/hJSiBhNURgE"
       ]
     },
     "languages": [],
@@ -4132,7 +4132,7 @@
     "name": "Ribeira and Douro River",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/uHO6kd7pl8U"
+        "https://www.youtube-nocookie.com/embed/nFfgnwkO2Bs"
       ]
     },
     "languages": [],
@@ -4341,6 +4341,18 @@
     },
     "languages": [],
     "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dvgJf82Hur9XYE",
+    "name": "San Carlos Marina and Red Hills",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/QjZZKVsb2rY"
+      ]
+    },
+    "languages": [],
+    "country": "mx",
     "isGeoBlocked": false
   },
   {
@@ -4788,18 +4800,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "nhZmTffZXLGUuC",
-    "name": "Somers Point Broadway Avenue Bay",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/VR_v0ir5IFQ"
-      ]
-    },
-    "languages": [],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "lSWKCMyeqg1k5s",
     "name": "Son Maties Beach",
     "sources": {
@@ -4876,7 +4876,7 @@
     "name": "Southampton Water Shipspotting",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/aD9fYMe7X20"
+        "https://www.youtube-nocookie.com/embed/Z3RKiK1laIY"
       ]
     },
     "languages": [],
@@ -4984,7 +4984,7 @@
     "name": "St. John's Harbour",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/W1dKsTlkxsk"
+        "https://www.youtube-nocookie.com/embed/rNefWXPZHCo"
       ]
     },
     "languages": [],
@@ -5176,7 +5176,7 @@
     "name": "Tamsui Ferry Pier",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/CvXs0zqXg9M"
+        "https://www.youtube-nocookie.com/embed/4GCKjl4jDhg"
       ]
     },
     "languages": [],
@@ -5524,7 +5524,7 @@
     "name": "Valdez South Boat Harbor & Marina",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/I_CWpD94PBs"
+        "https://www.youtube-nocookie.com/embed/R3QLmKtt6yI"
       ]
     },
     "languages": [],
@@ -6069,18 +6069,6 @@
     },
     "languages": [],
     "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "6cyGjsimpuH5f9",
-    "name": "Yokohama Port",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/s0FWUKS_Rmc"
-      ]
-    },
-    "languages": [],
-    "country": "jp",
     "isGeoBlocked": false
   },
   {

@@ -46,6 +46,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BYyWc810Nco1O9",
+    "name": "A+ Kids",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "v83xg8X6mcPJfC",
     "name": "ABC Entertains",
     "sources": {
@@ -281,6 +295,20 @@
       "fra"
     ],
     "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wAhOZxTBn6q208",
+    "name": "Barbie",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/f33xOpGctQU"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1147,6 +1175,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ktlYRPxBcG9QHV",
+    "name": "FOMO",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "x4BIIx4CJ3TF95",
     "name": "France 4",
     "sources": {
@@ -1366,7 +1408,7 @@
     "name": "Kids Land: Urdu",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/tCx29mT0Lok"
+        "https://www.youtube-nocookie.com/embed/4frefS61ym0"
       ]
     },
     "languages": [
@@ -1474,6 +1516,34 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e5EXvO8ucfhlsQ",
+    "name": "Leo Si Penjaga Alam",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/p1TyHORaAl4"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VbZ8w3CB16yED3",
+    "name": "Logi",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
     "isGeoBlocked": false
   },
   {
@@ -1974,11 +2044,25 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "s6KqEYALMNuA7D",
+    "name": "Pele",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "2SkwDt1DzEdQq9",
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/oNDaEVgTlek"
+        "https://www.youtube-nocookie.com/embed/SDuFvDIxL3M"
       ]
     },
     "languages": [
@@ -2112,6 +2196,20 @@
       "rus"
     ],
     "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XwfwM3hHZd68rJ",
+    "name": "Rai Yoyo",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
     "isGeoBlocked": false
   },
   {
@@ -2516,20 +2614,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Vb5UmL3kI10ppP",
-    "name": "Tooncast Brasil",
-    "sources": {
-      "streams": [
-        "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "pyISRtqhWbgLvs",
     "name": "Tooncast Panregional",
     "sources": {
@@ -2813,6 +2897,48 @@
       "spa"
     ],
     "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "o2WccnI2GeknPt",
+    "name": "Yalduti",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "STzHn0h1yGhErj",
+    "name": "Yalduti Songs",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qkuXLWkZ7LQFpL",
+    "name": "Yoyo",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
     "isGeoBlocked": false
   },
   {

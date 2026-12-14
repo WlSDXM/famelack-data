@@ -24,18 +24,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TPH2CVBwe0FAGE",
-    "name": "Alberta Finch Feeder",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/B2U1QSYgrbE"
-      ]
-    },
-    "languages": [],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "5Jca6IRily3k8T",
     "name": "Algonquin Park Boreal Forest Lookout",
     "sources": {
@@ -244,7 +232,7 @@
     "name": "Chesterman Beach, Tofino",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/mipOAPioCQg"
+        "https://www.youtube-nocookie.com/embed/LnUVETXfZqI"
       ]
     },
     "languages": [],
@@ -484,7 +472,7 @@
     "name": "Montreal Airport (YUL)",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Gw8FGKsY5-8"
+        "https://www.youtube-nocookie.com/embed/CvUUnmgmhsQ"
       ]
     },
     "languages": [],
@@ -508,7 +496,7 @@
     "name": "Mountain View Bird Feeder",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Zy0vCZYpAQk"
+        "https://www.youtube-nocookie.com/embed/a9u9UM28XuE"
       ]
     },
     "languages": [],
@@ -916,7 +904,7 @@
     "name": "St. John's Harbour",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/W1dKsTlkxsk"
+        "https://www.youtube-nocookie.com/embed/rNefWXPZHCo"
       ]
     },
     "languages": [],
@@ -940,7 +928,7 @@
     "name": "Steinbach Millennium Clock Tower",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/V2tjdeSATsQ"
+        "https://www.youtube-nocookie.com/embed/LOvpN4xRDRU"
       ]
     },
     "languages": [],
