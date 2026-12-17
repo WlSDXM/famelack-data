@@ -270,6 +270,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "JCokef05ozWI8Y",
+    "name": "Balapan International",
+    "sources": {
+      "streams": [
+        "https://live-3.otcnet.ru/Balapan/index.m3u8"
+      ]
+    },
+    "languages": [
+      "kaz"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "cGjSaev20uBBta",
     "name": "Banijay Mr Bean Animé",
     "sources": {
@@ -1361,20 +1375,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "EDJsRoJArkwgcL",
-    "name": "Jetix",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Spom2MaFi2A"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "95mvfX5TCBOt4J",
     "name": "Jungle Beat",
     "sources": {
@@ -1416,6 +1416,34 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yQPdPKGvAyjQ79",
+    "name": "Kids Land: Urdu",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/aeJdYkUvQ6k"
+      ]
+    },
+    "languages": [
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0xr9dDKplwszmy",
+    "name": "Kids TV",
+    "sources": {
+      "streams": [
+        "https://origin5.mediacdn.ru/live/kidstv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -1545,6 +1573,20 @@
       "heb"
     ],
     "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aWUdvngHDj9fCb",
+    "name": "Logos TV Kids",
+    "sources": {
+      "streams": [
+        "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
     "isGeoBlocked": false
   },
   {
@@ -1749,6 +1791,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "SyFiJ11h4Olpco",
+    "name": "Nick Jr Club",
+    "sources": {
+      "streams": [
+        "https://i.mjh.nz/.r/10-nick-jr.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "LhLrzvZ35u0Jdu",
     "name": "Nick Jr. Latin America",
     "sources": {
@@ -1835,19 +1891,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dlSxOcHpkY3viD",
-    "name": "NickOnline Bob Esponja",
+    "nanoid": "704pRLMY62Vl2d",
+    "name": "NickToons",
     "sources": {
       "streams": [
-        "https://bob.x1co.com.br/hls/stream.m3u8",
-        "https://bob.x1colegal.com/hls/stream.m3u8"
+        "https://i.mjh.nz/.r/10-nicktoons.m3u8"
       ]
     },
     "languages": [
-      "por"
+      "eng"
     ],
-    "country": "br",
-    "isGeoBlocked": false
+    "country": "au",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "eyL4xvR1sE1phq",
@@ -1876,6 +1931,20 @@
     ],
     "country": "fr",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Py1aaP2aWkSDdU",
+    "name": "NickToons 90s",
+    "sources": {
+      "streams": [
+        "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "jZAckV2XCo9tKn",
@@ -2078,7 +2147,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ChC6KUfV0Zg"
+        "https://www.youtube-nocookie.com/embed/UVaW72S7GgY"
       ]
     },
     "languages": [
@@ -2363,7 +2432,8 @@
     "name": "Smurf TV",
     "sources": {
       "streams": [
-        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065"
+        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065",
+        "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8"
       ]
     },
     "languages": [
@@ -2631,6 +2701,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Vb5UmL3kI10ppP",
+    "name": "Tooncast Brasil",
+    "sources": {
+      "streams": [
+        "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ULyYWUZcwIJmqd",
     "name": "Tooncast Brazil",
     "sources": {
@@ -2872,6 +2956,34 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Mlgtvn6qJ7cgX0",
+    "name": "Upin & Ipin Channel",
+    "sources": {
+      "streams": [
+        "https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8"
+      ]
+    },
+    "languages": [
+      "msa"
+    ],
+    "country": "my",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jVGzMarZT5lAy3",
+    "name": "Urban Kids",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
     "isGeoBlocked": false
   },
   {

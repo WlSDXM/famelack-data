@@ -70,6 +70,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "gNsbZRkxwyvoaB",
+    "name": "Animal Planet",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "K0FRmHrggxRl0x",
     "name": "Araruna TV",
     "sources": {
@@ -145,6 +159,20 @@
     "sources": {
       "streams": [
         "https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WEXI1KMxGeNuak",
+    "name": "Band RS",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
       ]
     },
     "languages": [
@@ -230,6 +258,20 @@
     "sources": {
       "streams": [
         "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yeGOxGUEcp1bap",
+    "name": "Canal 25 Jundiai",
+    "sources": {
+      "streams": [
+        "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
       ]
     },
     "languages": [
@@ -445,8 +487,11 @@
     "nanoid": "DqexB6yaP4LscU",
     "name": "CNN Brasil",
     "sources": {
+      "streams": [
+        "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8"
+      ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/uogK57N278A"
+        "https://www.youtube-nocookie.com/embed/-nsoYIRRhcY"
       ]
     },
     "languages": [
@@ -517,7 +562,8 @@
     "name": "Conexao TV",
     "sources": {
       "streams": [
-        "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
+        "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8",
+        "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -681,6 +727,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9XbbeVg1n5OqoY",
+    "name": "DreamWorks Channel Latin America Brazil",
+    "sources": {
+      "streams": [
+        "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "uBGBZ1tmmDfH55",
     "name": "Elemental Channel",
     "sources": {
@@ -771,6 +831,34 @@
     "sources": {
       "streams": [
         "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LwuXZMrWCojeSy",
+    "name": "FashionTV",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KWpkHYxq6dUNah",
+    "name": "Fish TV",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/FISH_TV_HD/playlist.m3u8"
       ]
     },
     "languages": [
@@ -953,7 +1041,22 @@
     "name": "History",
     "sources": {
       "streams": [
+        "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8",
         "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LibEmLeog5q1Cm",
+    "name": "History 2 Latin America Brazil",
+    "sources": {
+      "streams": [
+        "https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8"
       ]
     },
     "languages": [
@@ -1148,21 +1251,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dlSxOcHpkY3viD",
-    "name": "NickOnline Bob Esponja",
-    "sources": {
-      "streams": [
-        "https://bob.x1co.com.br/hls/stream.m3u8",
-        "https://bob.x1colegal.com/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "kuBm514WWhIzx5",
     "name": "NTV",
     "sources": {
@@ -1195,7 +1283,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ChC6KUfV0Zg"
+        "https://www.youtube-nocookie.com/embed/UVaW72S7GgY"
       ]
     },
     "languages": [
@@ -1223,7 +1311,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/pTu8Pwf_hD8"
+        "https://www.youtube-nocookie.com/embed/_hWuPjEUD90"
       ]
     },
     "languages": [
@@ -1322,10 +1410,25 @@
     "name": "Record News",
     "sources": {
       "streams": [
-        "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
+        "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
+        "https://streaming.sattvgo.com.br/RECORD_NEWS_HD/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/G8uQei_fJfY"
+        "https://www.youtube-nocookie.com/embed/88SDK4dITFY"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OBDd57YpdSCacm",
+    "name": "RecordTV Sao Paulo",
+    "sources": {
+      "streams": [
+        "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
       ]
     },
     "languages": [
@@ -1480,7 +1583,7 @@
     "name": "Rio TV Câmara",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/gZVgVpIQio4"
+        "https://www.youtube-nocookie.com/embed/Uog8uqh95BM"
       ]
     },
     "languages": [
@@ -1504,11 +1607,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "O8tFJhKTZ0GylR",
+    "name": "Santa Cruz Feira Digital",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/qXxInHjOdng"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "iHsfcZXYEPAKKO",
     "name": "Santuário Nacional de Aparecida",
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/juUt-rN5CVo"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zMInhl6JZJHQnT",
+    "name": "SBT Interior",
+    "sources": {
+      "streams": [
+        "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1552,7 +1683,7 @@
     "name": "SBT Rio",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/gqGBkITWoxg"
+        "https://www.youtube-nocookie.com/embed/GGHAcuaIfKk"
       ]
     },
     "languages": [
@@ -1566,7 +1697,7 @@
     "name": "SBT RS",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/5P9oUdBE_XM"
+        "https://www.youtube-nocookie.com/embed/PNA7cZG9ui4"
       ]
     },
     "languages": [
@@ -1730,6 +1861,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Vb5UmL3kI10ppP",
+    "name": "Tooncast Brasil",
+    "sources": {
+      "streams": [
+        "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ULyYWUZcwIJmqd",
     "name": "Tooncast Brazil",
     "sources": {
@@ -1831,11 +1976,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "pP6SnedE0hiHpP",
+    "name": "TV Arapuan",
+    "sources": {
+      "streams": [
+        "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "qIar6axvqjptwG",
     "name": "TV Assembleia Minas Gerais",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/txuwPit2yQI"
+        "https://www.youtube-nocookie.com/embed/Ud9UsccE_PY"
       ]
     },
     "languages": [
@@ -1849,7 +2008,22 @@
     "name": "TV Brasil",
     "sources": {
       "streams": [
+        "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
         "https://tvbrasil-stream.ebc.com.br/index.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2bhXPviPJO5yGg",
+    "name": "TV Brasil Oeste",
+    "sources": {
+      "streams": [
+        "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1932,6 +2106,9 @@
     "nanoid": "eNtixsVkVoQMqL",
     "name": "TV Cancao Nova",
     "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/CANCAO_NOVA_HD/playlist.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/37tiRQro854"
       ]
@@ -2004,6 +2181,7 @@
     "sources": {
       "streams": [
         "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
+        "https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8",
         "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
       ]
     },
@@ -2042,10 +2220,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "j0rhAcSv4fHdWj",
+    "name": "TV Escola",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "xKDQOqASQ4agQQ",
     "name": "TV Globo Sao Paulo",
     "sources": {
       "streams": [
+        "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
         "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8"
       ]
     },
@@ -2089,20 +2282,6 @@
     "sources": {
       "streams": [
         "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Xpp6oPU4K564FV",
-    "name": "TV Litoral RN",
-    "sources": {
-      "streams": [
-        "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2210,20 +2389,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "9Z6UmtBHKa0451",
-    "name": "TV Notícia",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/EwbBjAJR35k"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "dcIkvJvyHx3mhL",
     "name": "TV Padre Cicero",
     "sources": {
@@ -2266,6 +2431,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "LOWY7rfXnzxk0l",
+    "name": "TV Ra Tim Bum",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "83xAZSUasM37Zn",
     "name": "TV Sao Raimundo",
     "sources": {
@@ -2299,6 +2478,20 @@
     "sources": {
       "streams": [
         "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Apy4C6DTjAR2zf",
+    "name": "TV Tambaú",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/cGyR1yC5Hu4"
       ]
     },
     "languages": [
@@ -2406,6 +2599,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "UnzV9n8PzA8nFp",
+    "name": "TVCOM Maceio",
+    "sources": {
+      "streams": [
+        "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "eTCuy4QKHtum76",
     "name": "TVE RS",
     "sources": {
@@ -2495,6 +2702,34 @@
     "sources": {
       "streams": [
         "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token="
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bSjiMWKUM2FoOp",
+    "name": "Urban Docs",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jVGzMarZT5lAy3",
+    "name": "Urban Kids",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
       ]
     },
     "languages": [

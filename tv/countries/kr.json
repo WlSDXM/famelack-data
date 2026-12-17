@@ -389,20 +389,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "74ztzWkevgsiPp",
-    "name": "HLCG-DTV",
-    "sources": {
-      "streams": [
-        "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "kor"
-    ],
-    "country": "kr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "GCDtsdmWOrJKEn",
     "name": "HLCQ-DTV",
     "sources": {
@@ -519,7 +505,7 @@
     "name": "JTBC News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/SxtKKfgNbmI"
+        "https://www.youtube-nocookie.com/embed/hr89BvhZ2co"
       ]
     },
     "languages": [
@@ -533,7 +519,7 @@
     "name": "KBS News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Vhjzh5yICP0"
+        "https://www.youtube-nocookie.com/embed/Qub3Y1dtXBU"
       ]
     },
     "languages": [
@@ -701,7 +687,7 @@
     "name": "SBS",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/276JD6_zQkw"
+        "https://www.youtube-nocookie.com/embed/apjgJqAM1lM"
       ]
     },
     "languages": [
@@ -953,7 +939,7 @@
     "name": "서울경제TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ciA-0rInLwQ"
+        "https://www.youtube-nocookie.com/embed/fIHnmEmNeYg"
       ]
     },
     "languages": [

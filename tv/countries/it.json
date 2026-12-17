@@ -84,21 +84,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "9A1htfCEwiLjFs",
-    "name": "111 TV",
-    "sources": {
-      "streams": [
-        "https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "QAWNpXBSxe4wt2",
     "name": "A2i TV",
     "sources": {
@@ -283,6 +268,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "oiQBfbefcaDjm2",
+    "name": "Bom Channel",
+    "sources": {
+      "streams": [
+        "https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "enn4H4qkUlzoNX",
     "name": "CafeTV24",
     "sources": {
@@ -352,6 +351,20 @@
     ],
     "country": "it",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "z2SWaKhNk86Yha",
+    "name": "Canale Italia",
+    "sources": {
+      "streams": [
+        "https://liveac915ha.streamcloud.it/channel11/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "k6G3LVSwIgLHNR",
@@ -482,6 +495,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "6jBz2q9Am2AqOo",
+    "name": "DI.TV 80",
+    "sources": {
+      "streams": [
+        "https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "wGsd3AGeVCjyY0",
     "name": "Discovery Channel",
     "sources": {
@@ -539,6 +566,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "WoJUR278oRCn3h",
+    "name": "EQUtv",
+    "sources": {
+      "streams": [
+        "https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "kNkzKA2MNou9IN",
     "name": "Espansione TV",
     "sources": {
@@ -558,20 +599,6 @@
     "sources": {
       "streams": [
         "https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "9WSiayxnGFvm8r",
-    "name": "Etna Espresso Channel",
-    "sources": {
-      "streams": [
-        "https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8"
       ]
     },
     "languages": [
@@ -614,6 +641,20 @@
     "sources": {
       "streams": [
         "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EkRX5ECzNoxWPQ",
+    "name": "Gambero Rosso Channel",
+    "sources": {
+      "streams": [
+        "https://amg14891-amg14891c3-amgplt0033.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c3-amgplt0033/playlist.m3u8"
       ]
     },
     "languages": [
@@ -910,6 +951,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "MjsFAfuJZahy14",
+    "name": "La5",
+    "sources": {
+      "streams": [
+        "https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "Zkiezd87MXfpb3",
     "name": "LA7",
     "sources": {
@@ -1065,11 +1120,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "fR0ICU1okqQxU4",
-    "name": "Minformo TV",
+    "nanoid": "ffGmMhn32f5osC",
+    "name": "Medjugorje Italia TV",
     "sources": {
       "streams": [
-        "https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8"
+        "https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1276,11 +1331,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "S8N3Bm3LD8AIRI",
-    "name": "Prima TV",
+    "nanoid": "Bf229RUVr1fA3u",
+    "name": "Prima Free",
     "sources": {
       "streams": [
-        "https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8"
+        "https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1420,6 +1475,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "DPAnfaUP0Mg9YU",
+    "name": "Radio Italia TV",
+    "sources": {
+      "streams": [
+        "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Fmm6kG9Rsl85sE",
     "name": "Radio Norba TV",
     "sources": {
@@ -1453,6 +1522,20 @@
     "sources": {
       "streams": [
         "https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DBx8ing8t75uh7",
+    "name": "Radio Radio TV",
+    "sources": {
+      "streams": [
+        "https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b0903711eeb7c62796fbf7de76/index.m3u8"
       ]
     },
     "languages": [
@@ -1764,6 +1847,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ovRMPx83g3iuQp",
+    "name": "Rei TV",
+    "sources": {
+      "streams": [
+        "https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "eYwyGDu2uBi4Eo",
     "name": "Rete 4",
     "sources": {
@@ -1974,6 +2071,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "oqN5ACQhB7Jq82",
+    "name": "RTM TV",
+    "sources": {
+      "streams": [
+        "https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "G0rc8hGKnhYbPx",
     "name": "RTP",
     "sources": {
@@ -2089,20 +2200,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "1Ej97eV6LTSzZm",
-    "name": "Super Six",
-    "sources": {
-      "streams": [
-        "https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "3WLQIvLWgJCx9b",
     "name": "Super TV",
     "sources": {
@@ -2122,6 +2219,20 @@
     "sources": {
       "streams": [
         "https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TapdG3gwdyMX3z",
+    "name": "Taurianova TV",
+    "sources": {
+      "streams": [
+        "https://5f22d76e220e1.streamlock.net/taurianovatv/taurianovatv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2500,6 +2611,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "s5u1P4o8oZzOs2",
+    "name": "TLT Molise",
+    "sources": {
+      "streams": [
+        "https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "PoFjoPeTQSvrgP",
     "name": "TR Sport",
     "sources": {
@@ -2547,6 +2672,20 @@
     "sources": {
       "streams": [
         "https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kVRqkfw56FIDW8",
+    "name": "TV Yes Italia",
+    "sources": {
+      "streams": [
+        "https://stream1.aswifi.it/radioyes/live/index.m3u8"
       ]
     },
     "languages": [
@@ -2636,6 +2775,20 @@
     },
     "languages": [
       "eng",
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KMmNwEYFDUbNSW",
+    "name": "Video Mediterraneo",
+    "sources": {
+      "streams": [
+        "https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8"
+      ]
+    },
+    "languages": [
       "ita"
     ],
     "country": "it",

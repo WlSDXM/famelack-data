@@ -18,7 +18,7 @@
     "name": "AAC Television",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/NsvS7icjyA0"
+        "https://www.youtube-nocookie.com/embed/tRqOuQmq3SY"
       ]
     },
     "languages": [
@@ -60,7 +60,7 @@
     "name": "CoinVaultTV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6whPH1jpBxw"
+        "https://www.youtube-nocookie.com/embed/oOh9wy4-Ubc"
       ]
     },
     "languages": [
@@ -109,20 +109,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "SZKqh8My275jx3",
-    "name": "FairON",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/OSqnFhVcago"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "at",
     "isGeoBlocked": false
   },
   {
@@ -563,20 +549,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5UAjqF3w6vHQFH",
-    "name": "Magnificent Movies Network",
-    "sources": {
-      "streams": [
-        "https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "zp392zIs8jMyat",
     "name": "momo購物一台 CH48",
     "sources": {
@@ -687,20 +659,6 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "OLmlejUUhCqlk2",
-    "name": "QVC",
-    "sources": {
-      "streams": [
-        "https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
     "isGeoBlocked": false
   },
   {

@@ -220,7 +220,7 @@
     "name": "B SMART",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/C5NRehkS27o"
+        "https://www.youtube-nocookie.com/embed/aVC3RF-PoIg"
       ]
     },
     "languages": [
@@ -1864,20 +1864,6 @@
     "sources": {
       "streams": [
         "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "e2QKMdwgfK4Vxo",
-    "name": "Simon Super Lapin",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/eNE_60qXa5w"
       ]
     },
     "languages": [

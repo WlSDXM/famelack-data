@@ -74,8 +74,8 @@
     "name": "ARD-alpha",
     "sources": {
       "streams": [
-        "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8",
-        "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+        "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+        "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8"
       ]
     },
     "languages": [
@@ -1050,20 +1050,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ZPgJUziKYvsqXI",
-    "name": "Monroe Community Media Education Channel",
-    "sources": {
-      "streams": [
-        "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "RnFrGKKVa14zlp",
     "name": "Nashua ETV",
     "sources": {
@@ -1727,7 +1713,7 @@
     "name": "Uniwersytet im. Adama Mickiewicza w Poznaniu",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/kOjlJijMGng"
+        "https://www.youtube-nocookie.com/embed/Q-OUAL70USw"
       ]
     },
     "languages": [

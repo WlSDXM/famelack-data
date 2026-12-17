@@ -238,20 +238,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "mbc3tMycOFDjGt",
-    "name": "Canal 2 de Ushuaia",
-    "sources": {
-      "streams": [
-        "https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "DpnzXicEKSJJa1",
     "name": "Canal 2 Gualeguay",
     "sources": {
@@ -350,6 +336,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "orfuIaNTEmG6BY",
+    "name": "Canal 3 Pinamar",
+    "sources": {
+      "streams": [
+        "https://intelincloud01.com.ar/hls/cn3/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "kmjpquId56QTiI",
     "name": "Canal 4 Esquel",
     "sources": {
@@ -439,6 +439,20 @@
     "sources": {
       "streams": [
         "https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Lp6abhRcVXYInw",
+    "name": "Canal 5 TV Chepes",
+    "sources": {
+      "streams": [
+        "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8"
       ]
     },
     "languages": [
@@ -666,7 +680,7 @@
         "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/eXp5AisiWxU"
+        "https://www.youtube-nocookie.com/embed/eCS9KYjukcg"
       ]
     },
     "languages": [
@@ -723,6 +737,20 @@
     "sources": {
       "streams": [
         "https://streamconex.com:19360/puan/puan.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MaonGrlqkdtlLv",
+    "name": "Canal 79 Santa Clara del Mar",
+    "sources": {
+      "streams": [
+        "https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8"
       ]
     },
     "languages": [
@@ -886,6 +914,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "cgvTkLP9OSObzh",
+    "name": "Caras TV",
+    "sources": {
+      "streams": [
+        "https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "vUd9BZTcBgBOm3",
     "name": "Catamarca TV",
     "sources": {
@@ -989,6 +1031,20 @@
     "sources": {
       "streams": [
         "https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "c2k5mg9wITshic",
+    "name": "Corrientes TV",
+    "sources": {
+      "streams": [
+        "https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1145,7 +1201,7 @@
     "name": "El Observador 107.9",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/vk2QP5lKvHg"
+        "https://www.youtube-nocookie.com/embed/T14FrxXD0Ys"
       ]
     },
     "languages": [
@@ -1229,7 +1285,7 @@
     "name": "El Tres TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/l-ERb53tOgw"
+        "https://www.youtube-nocookie.com/embed/k1hb7tL9efo"
       ]
     },
     "languages": [
@@ -1511,8 +1567,8 @@
     "name": "NET TV",
     "sources": {
       "streams": [
-        "https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8",
-        "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8"
+        "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
+        "https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1776,6 +1832,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "4mdYQiNJkinqB7",
+    "name": "T5 Satelital",
+    "sources": {
+      "streams": [
+        "https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lwUs8vce39cW6q",
+    "name": "Tele Posadas",
+    "sources": {
+      "streams": [
+        "https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Go5SKBRSJ9PYYw",
     "name": "Telediario Digital",
     "sources": {
@@ -1808,7 +1892,7 @@
     "name": "Telefe Rosario",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/hup0sP670tg"
+        "https://www.youtube-nocookie.com/embed/Lk2bC8XPLrI"
       ]
     },
     "languages": [
@@ -1865,20 +1949,6 @@
     "sources": {
       "streams": [
         "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0RDZ86LiXSDIjn",
-    "name": "TIV Television",
-    "sources": {
-      "streams": [
-        "https://videohd.live:19360/8008/8008.m3u8"
       ]
     },
     "languages": [
@@ -2005,7 +2075,7 @@
     "name": "Urbana Play 104.3 FM",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/9nc7iSF9tu4"
+        "https://www.youtube-nocookie.com/embed/sNzK1tXTeM0"
       ]
     },
     "languages": [

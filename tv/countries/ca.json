@@ -220,7 +220,7 @@
         "https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/5vfaDsMhCF4"
+        "https://www.youtube-nocookie.com/embed/GTaENpC2aF0"
       ]
     },
     "languages": [
@@ -724,6 +724,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "rpQ8RA1mbZgwRB",
+    "name": "Ici Radio-Canada Télé Estrie (CKSH-DT)",
+    "sources": {
+      "streams": [
+        "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "F9aDzRqkUxfvHV",
     "name": "Ici Radio-Canada Télé Manitoba (CBWFT-DT)",
     "sources": {
@@ -799,6 +813,20 @@
     "sources": {
       "streams": [
         "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "fEhQEHi1zhQ9J9",
+    "name": "Ici Radio-Canada Télé Saskatchewan (CBKFT-DT)",
+    "sources": {
+      "streams": [
+        "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8"
       ]
     },
     "languages": [
@@ -2154,7 +2182,7 @@
     "name": "TV Témis",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PCIt8YvZ5g4"
+        "https://www.youtube-nocookie.com/embed/5Sj6tdXZigQ"
       ]
     },
     "languages": [

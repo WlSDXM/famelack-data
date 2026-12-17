@@ -29,6 +29,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "o7RTVyTL6BV0iX",
+    "name": "ANTV",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/antv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ciUS0lRhmTtePT",
     "name": "Anzoategui TV",
     "sources": {
@@ -212,11 +226,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uShK1SgZwLoTJ4",
-    "name": "Isla TV",
+    "nanoid": "L2vaUyfehZpjxw",
+    "name": "Inter TV",
     "sources": {
       "streams": [
-        "https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8"
+        "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8"
       ]
     },
     "languages": [
@@ -226,11 +240,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "MIcJy2C1jnLtEJ",
-    "name": "KandelaTV",
+    "nanoid": "uShK1SgZwLoTJ4",
+    "name": "Isla TV",
     "sources": {
       "streams": [
-        "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8"
+        "https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -636,6 +650,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "XdOMLij5yy08uC",
+    "name": "TVM para ti",
+    "sources": {
+      "streams": [
+        "https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "plr8p8zjDPs7Ks",
     "name": "TVS",
     "sources": {
@@ -655,20 +683,6 @@
     "sources": {
       "streams": [
         "https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "aPoebbGsPHojms",
-    "name": "UniTV",
-    "sources": {
-      "streams": [
-        "https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8"
       ]
     },
     "languages": [
