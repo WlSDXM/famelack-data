@@ -142,21 +142,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "avEUF8A69PpLx5",
-    "name": "3.16 Channel",
-    "sources": {
-      "streams": [
-        "https://316hls.wns.live/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "ara",
-      "eng"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "9hKNWF9xXo3HVH",
     "name": "3HD",
     "sources": {
@@ -8263,6 +8248,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "gW53Fkph7irXJE",
+    "name": "Exprezion TV",
+    "sources": {
+      "streams": [
+        "https://stream2.blserver.cl/hls/expreziontv3/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "gtPfYBEIr9INvX",
     "name": "Extra 86 TV",
     "sources": {
@@ -13449,7 +13448,8 @@
       ]
     },
     "languages": [
-      "fin"
+      "fin",
+      "swe"
     ],
     "country": "fi",
     "isGeoBlocked": false
@@ -15995,7 +15995,12 @@
       ]
     },
     "languages": [
-      "fra"
+      "bba",
+      "fon",
+      "fra",
+      "ful",
+      "gej",
+      "guw"
     ],
     "country": "bj",
     "isGeoBlocked": false

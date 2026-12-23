@@ -179,8 +179,8 @@
       ]
     },
     "languages": [
-      "ara",
-      "eng"
+      "eng",
+      "fas"
     ],
     "country": "sa",
     "isGeoBlocked": false
@@ -31828,6 +31828,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "gW53Fkph7irXJE",
+    "name": "Exprezion TV",
+    "sources": {
+      "streams": [
+        "https://stream2.blserver.cl/hls/expreziontv3/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "gtPfYBEIr9INvX",
     "name": "Extra 86 TV",
     "sources": {
@@ -31923,6 +31937,20 @@
       "spa"
     ],
     "country": "pa",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "i1YBv1IdqjF0o2",
+    "name": "Fahada TV Tamil",
+    "sources": {
+      "streams": [
+        "https://fahada-tv.aktharcrash.workers.dev/fahada-tv.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "lk",
     "isGeoBlocked": false
   },
   {
@@ -33968,21 +33996,6 @@
     ],
     "country": "us",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "PpZ44VFR01MOAT",
-    "name": "FOX Sports",
-    "sources": {
-      "streams": [
-        "https://amg02855-foxsports-amg02855c1-xumo-us-1755.playouts.now.amagi.tv/Fox-Sports-AmazonNews/playlist.m3u8",
-        "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
   },
   {
     "nanoid": "t5msHgNGG9QAPb",
@@ -54570,7 +54583,8 @@
       ]
     },
     "languages": [
-      "fin"
+      "fin",
+      "swe"
     ],
     "country": "fi",
     "isGeoBlocked": false
@@ -62026,7 +62040,12 @@
       ]
     },
     "languages": [
-      "fra"
+      "bba",
+      "fon",
+      "fra",
+      "ful",
+      "gej",
+      "guw"
     ],
     "country": "bj",
     "isGeoBlocked": false
@@ -75855,6 +75874,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "LTAROcweceFtKZ",
+    "name": "Secret Of Future TV",
+    "sources": {
+      "streams": [
+        "https://vofsounds.com/tv/live.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "swa"
+    ],
+    "country": "ke",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "5J132TbInkq065",
     "name": "Seenluft24",
     "sources": {
@@ -79616,6 +79650,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "PSAehGmylEaBLU",
+    "name": "Star Muslim TV",
+    "sources": {
+      "streams": [
+        "https://fahada-tv.aktharcrash.workers.dev/star-muslim-tv.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "wTn8t48jb6lXBN",
     "name": "Star Television",
     "sources": {
@@ -79872,6 +79920,20 @@
       "deu"
     ],
     "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "25ZNUn4YbArAJM",
+    "name": "Stingray Alternative",
+    "sources": {
+      "streams": [
+        "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
     "isGeoBlocked": false
   },
   {
@@ -80476,20 +80538,6 @@
     "sources": {
       "streams": [
         "https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "25ZNUn4YbArAJM",
-    "name": "Stingray Rock Alternative",
-    "sources": {
-      "streams": [
-        "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
       ]
     },
     "languages": [
@@ -87440,6 +87488,20 @@
       "ell"
     ],
     "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BTeDWeKiaGSnnq",
+    "name": "Throng Discover",
+    "sources": {
+      "streams": [
+        "https://tv.tensorust.com/live/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {

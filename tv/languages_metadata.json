@@ -47,7 +47,7 @@
   "ara": {
     "name": "Arabic",
     "nativeName": "العربية",
-    "channelCount": 260
+    "channelCount": 259
   },
   "arb": {
     "name": "Standard Arabic",
@@ -82,6 +82,11 @@
   "bak": {
     "name": "Bashkir",
     "nativeName": "Башҡорт",
+    "channelCount": 1
+  },
+  "bba": {
+    "name": "Baatonum",
+    "nativeName": "Baatɔnum",
     "channelCount": 1
   },
   "bel": {
@@ -177,7 +182,7 @@
   "eng": {
     "name": "English",
     "nativeName": "English",
-    "channelCount": 2197
+    "channelCount": 2198
   },
   "est": {
     "name": "Estonian",
@@ -197,7 +202,7 @@
   "fas": {
     "name": "Persian",
     "nativeName": "فارسی",
-    "channelCount": 94
+    "channelCount": 95
   },
   "fil": {
     "name": "Filipino",
@@ -212,7 +217,7 @@
   "fon": {
     "name": "Fon",
     "nativeName": "Fɔ̀ngbè",
-    "channelCount": 1
+    "channelCount": 2
   },
   "fra": {
     "name": "French",
@@ -224,9 +229,19 @@
     "nativeName": "Frysk",
     "channelCount": 1
   },
+  "ful": {
+    "name": "Fula",
+    "nativeName": "Fulfulde / Pulaar / Pular",
+    "channelCount": 1
+  },
   "gcf": {
     "name": "Guadeloupean Creole French",
     "nativeName": "Kréyòl Gwadloup",
+    "channelCount": 1
+  },
+  "gej": {
+    "name": "Gen",
+    "nativeName": null,
     "channelCount": 1
   },
   "gle": {
@@ -253,6 +268,11 @@
     "name": "Gujarati",
     "nativeName": "ગુજરાતી",
     "channelCount": 19
+  },
+  "guw": {
+    "name": "Gun",
+    "nativeName": "Gungbe",
+    "channelCount": 1
   },
   "hat": {
     "name": "Haitian Creole",
@@ -647,7 +667,7 @@
   "spa": {
     "name": "Spanish",
     "nativeName": "Español",
-    "channelCount": 1557
+    "channelCount": 1558
   },
   "sqi": {
     "name": "Albanian",
@@ -672,17 +692,17 @@
   "swa": {
     "name": "Swahili",
     "nativeName": "Kiswahili",
-    "channelCount": 6
+    "channelCount": 7
   },
   "swe": {
     "name": "Swedish",
     "nativeName": "Svenska",
-    "channelCount": 11
+    "channelCount": 12
   },
   "tam": {
     "name": "Tamil",
     "nativeName": "தமிழ்",
-    "channelCount": 87
+    "channelCount": 89
   },
   "taq": {
     "name": "Tamasheq",

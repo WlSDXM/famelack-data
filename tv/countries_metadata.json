@@ -321,7 +321,7 @@
     "capital": "Santiago",
     "timeZone": "America/Santiago",
     "hasChannels": true,
-    "channelCount": 175
+    "channelCount": 176
   },
   "CM": {
     "country": "Cameroon",
@@ -776,7 +776,7 @@
     "capital": "Nairobi",
     "timeZone": "Africa/Nairobi",
     "hasChannels": true,
-    "channelCount": 12
+    "channelCount": 13
   },
   "KG": {
     "country": "Kyrgyzstan",
@@ -881,7 +881,7 @@
     "capital": "Sri Jayawardenepura Kotte",
     "timeZone": "Asia/Colombo",
     "hasChannels": true,
-    "channelCount": 15
+    "channelCount": 17
   },
   "LR": {
     "country": "Liberia",
