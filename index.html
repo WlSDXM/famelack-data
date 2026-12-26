@@ -5013,11 +5013,13 @@ window.saveTVFavorites(existingTV);
 (function () {
   function fit() {
     const b = document.body, de = document.documentElement, pad = 28;
-    b.style.zoom = '';                                  // measure at natural size
-    const vw = de.clientWidth, vh = de.clientHeight;
     const cont = document.querySelector('.container');
-    const cw = (cont ? cont.offsetWidth : de.scrollWidth) + 40;
-    const ch = de.scrollHeight;
+    if (!cont) return;
+    b.style.zoom = '';                                  // measure at natural size
+    const rect = cont.getBoundingClientRect();          // true content box, NOT viewport-clamped
+    const vw = de.clientWidth, vh = de.clientHeight;
+    const cw = rect.width + 40;                          // content width + side breathing room
+    const ch = rect.height + 48;                         // content height + top/bottom breathing room
     let z = Math.min((vw - pad) / cw, (vh - pad) / ch); // largest scale that fits both
     z = Math.max(0.7, Math.min(z, 2.2));                // sane bounds
     b.style.zoom = (z > 0.98 && z < 1.02) ? '' : z.toFixed(3);
