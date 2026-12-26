@@ -71,14 +71,9 @@
             margin: 0 auto;
         }
 
-        /* Scale the whole page up on large monitors (1440p / 4K) while leaving
-           laptops, tablets and phones exactly as they are. Browsers that don't
-           support `zoom` simply ignore it and show the default size.
-           Tune these numbers to taste — higher = bigger. */
-        @media (min-width: 1600px) and (min-height: 900px)  { body { zoom: 1.15; } }
-        @media (min-width: 2000px) and (min-height: 1000px) { body { zoom: 1.30; } }
-        @media (min-width: 2400px) and (min-height: 1200px) { body { zoom: 1.60; } }
-        @media (min-width: 3200px) and (min-height: 1450px) { body { zoom: 1.90; } }
+        /* Page scaling is handled by the auto-fit script at the end of <body>:
+           it measures the real viewport and content and scales to fit, so the
+           page gets bigger on large monitors without ever causing scrollbars. */
 
         h1.earth-title {
             border-bottom: 1px solid var(--border-color);
@@ -5010,6 +5005,30 @@ window.saveTVFavorites(existingTV);
     // ============ INIT ============
     loadWebcamCountries();
     loadRadioCountries();
+</script>
+
+<!-- Auto-fit: scale the page to fit the viewport (bigger on large monitors,
+     smaller when needed) so it never produces scrollbars, on any screen. -->
+<script>
+(function () {
+  function fit() {
+    const b = document.body, de = document.documentElement, pad = 28;
+    b.style.zoom = '';                                  // measure at natural size
+    const vw = de.clientWidth, vh = de.clientHeight;
+    const cont = document.querySelector('.container');
+    const cw = (cont ? cont.offsetWidth : de.scrollWidth) + 40;
+    const ch = de.scrollHeight;
+    let z = Math.min((vw - pad) / cw, (vh - pad) / ch); // largest scale that fits both
+    z = Math.max(0.7, Math.min(z, 2.2));                // sane bounds
+    b.style.zoom = (z > 0.98 && z < 1.02) ? '' : z.toFixed(3);
+  }
+  window.addEventListener('resize', fit);   // re-fits when moved/resized between monitors
+  window.addEventListener('focus', fit);
+  window.addEventListener('load', fit);
+  [120, 400, 1000, 2200].forEach(function (ms) { setTimeout(fit, ms); }); // settle fonts/media
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fit);
+  else fit();
+})();
 </script>
 </body>
 </html>
