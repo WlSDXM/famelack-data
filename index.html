@@ -71,6 +71,15 @@
             margin: 0 auto;
         }
 
+        /* Scale the whole page up on large monitors (1440p / 4K) while leaving
+           laptops, tablets and phones exactly as they are. Browsers that don't
+           support `zoom` simply ignore it and show the default size.
+           Tune these numbers to taste — higher = bigger. */
+        @media (min-width: 1600px) { body { zoom: 1.15; } }
+        @media (min-width: 2000px) { body { zoom: 1.30; } }
+        @media (min-width: 2400px) { body { zoom: 1.60; } }
+        @media (min-width: 3200px) { body { zoom: 1.90; } }
+
         h1.earth-title {
             border-bottom: 1px solid var(--border-color);
             padding-bottom: 10px;
