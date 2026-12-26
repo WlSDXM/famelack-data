@@ -5012,17 +5012,23 @@ window.saveTVFavorites(existingTV);
 <script>
 (function () {
   function fit() {
-    const b = document.body, de = document.documentElement, pad = 28;
-    const cont = document.querySelector('.container');
-    if (!cont) return;
-    b.style.zoom = '';                                  // measure at natural size
-    const rect = cont.getBoundingClientRect();          // true content box, NOT viewport-clamped
-    const vw = de.clientWidth, vh = de.clientHeight;
-    const cw = rect.width + 40;                          // content width + side breathing room
-    const ch = rect.height + 48;                         // content height + top/bottom breathing room
-    let z = Math.min((vw - pad) / cw, (vh - pad) / ch); // largest scale that fits both
-    z = Math.max(0.7, Math.min(z, 2.2));                // sane bounds
-    b.style.zoom = (z > 0.98 && z < 1.02) ? '' : z.toFixed(3);
+    const b = document.body, de = document.documentElement;
+    const vw = de.clientWidth;
+    // Target: scale up toward the screen width (never below 1x, capped at 2x).
+    let z = Math.min(2.0, Math.max(1.0, (vw * 0.82) / 1240));
+    b.style.zoom = z;
+    // Then back off until nothing overflows — checks the REAL page, so the
+    // animated globe's height can't fool it. Intermediate steps don't repaint,
+    // so there's no flicker; only the final value is shown.
+    let guard = 0;
+    while (z > 0.72 &&
+           (de.scrollHeight > de.clientHeight + 1 || de.scrollWidth > de.clientWidth + 1) &&
+           guard < 60) {
+      z = Math.round((z - 0.025) * 1000) / 1000;
+      b.style.zoom = z;
+      guard++;
+    }
+    b.style.zoom = (z > 0.98 && z < 1.02) ? '' : z;     // native when not scaling
   }
   window.addEventListener('resize', fit);   // re-fits when moved/resized between monitors
   window.addEventListener('focus', fit);
