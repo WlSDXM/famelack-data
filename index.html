@@ -40,7 +40,7 @@
 
         @font-face {
             font-family: 'stealth57';
-            src: url('https://raw.githubusercontent.com/WlSDXM/famelack-data/main/stealth57.otf') format('opentype');
+            src: url('./stealth57.otf') format('opentype');
             font-weight: normal;
             font-style: normal;
             font-display: swap;
@@ -1005,7 +1005,9 @@
 </div>
 
 <script>
-    const BASE = 'https://raw.githubusercontent.com/WlSDXM/famelack-data/main';
+    // Served from this same GitHub Pages site (robust CDN) instead of raw.githubusercontent.com,
+    // which rate-limits and returns 503s that left the dropdowns empty.
+    const BASE = '.';
 
     // --- Custom radio additions / fixes (lives here so it survives upstream data merges) ---
     // Stations not in the Famelack data. Key = lowercase country code, value = array of
@@ -3461,7 +3463,7 @@
         worldMap.onerror = () => {
             console.error('Failed to load world map');
         };
-        worldMap.src = 'https://raw.githubusercontent.com/WlSDXM/famelack-data/main/world-map.png';
+        worldMap.src = './world-map.png';
 
         function isLand(lat, lon) {
             if (!mapData) return false;
