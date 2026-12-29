@@ -1,0 +1,38 @@
+[
+  {
+    "nanoid": "AI6aMNjSWoNYev",
+    "name": "Fuego Volcano Eruption Cam",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/slgJZXVK8mg"
+      ]
+    },
+    "languages": [],
+    "country": "gt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6W7atdQSwndwYh",
+    "name": "Volcán de Fuego",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/PeHnG_3vFYs"
+      ]
+    },
+    "languages": [],
+    "country": "gt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jfZiU8UrfovgFp",
+    "name": "Volcán de Fuego",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/2GdRAtnqAWY"
+      ]
+    },
+    "languages": [],
+    "country": "gt",
+    "isGeoBlocked": false
+  }
+]
