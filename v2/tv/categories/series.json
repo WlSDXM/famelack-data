@@ -964,22 +964,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "U81csRB9YHDFcc",
-    "name": "Mireasa",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "lUe0NaFHoGcU2K",
     "name": "Most Haunted",
     "sources": {

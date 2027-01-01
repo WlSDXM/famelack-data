@@ -198,22 +198,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4EvTOsIv6UsT6I",
-    "name": "CNM Noticias",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "jDP6MUrSN5cKSo",
     "name": "DD Kisan",
     "sources": {
@@ -277,9 +261,6 @@
         },
         {
           "url": "https://hncfree-samsung-uk.amagi.tv/playlist.m3u8"
-        },
-        {
-          "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
         }
       ]
     },
@@ -411,6 +392,22 @@
       "deu"
     ],
     "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bcFsomEBowqYIB",
+    "name": "Productiva TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
     "isGeoBlocked": false
   },
   {

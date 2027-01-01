@@ -1,19 +1,5 @@
 [
   {
-    "nanoid": "aoIXV21LUXbgqK",
-    "name": "A7TV",
-    "sources": {
-      "streams": [
-        "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "g5kkuBi9J5OPSY",
     "name": "Agro TV",
     "sources": {
@@ -103,20 +89,6 @@
     "sources": {
       "streams": [
         "https://livestream.a3sv.ro/master.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "9UqseJeoJNwuVC",
-    "name": "Antena Monden",
-    "sources": {
-      "streams": [
-        "https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8"
       ]
     },
     "languages": [
@@ -708,20 +680,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "U81csRB9YHDFcc",
-    "name": "Mireasa",
-    "sources": {
-      "streams": [
-        "https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "FOsU86TnzYmDGQ",
     "name": "MISA TV",
     "sources": {
@@ -834,20 +792,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "9xUJv2oeOBDuxS",
-    "name": "NBA AntenaPlay",
-    "sources": {
-      "streams": [
-        "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Q3QVK9ztLV6QB3",
     "name": "NCN",
     "sources": {
@@ -881,6 +825,20 @@
     "sources": {
       "streams": [
         "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XTcUxyWVcARq7e",
+    "name": "Nova TV Brasov",
+    "sources": {
+      "streams": [
+        "https://xpander.ro:2026/live/nova/playlist.m3u8"
       ]
     },
     "languages": [
@@ -994,20 +952,6 @@
     "sources": {
       "streams": [
         "https://media.3netmedia.ro/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "BEYVH24fbdnqEV",
-    "name": "Radio Romania Antena Satelor",
-    "sources": {
-      "streams": [
-        "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
       ]
     },
     "languages": [
@@ -1132,6 +1076,20 @@
     "sources": {
       "streams": [
         "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aoIXV21LUXbgqK",
+    "name": "Sapte TV",
+    "sources": {
+      "streams": [
+        "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8"
       ]
     },
     "languages": [

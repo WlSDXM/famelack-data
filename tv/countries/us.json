@@ -566,6 +566,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "iQ5p9seSJcyLBu",
+    "name": "ABC 15 Phoenix AZ (KNXV-TV)",
+    "sources": {
+      "streams": [
+        "https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8",
+        "https://content.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "MtdwmbVUpAyfPH",
     "name": "ABC 20/20",
     "sources": {
@@ -586,6 +601,20 @@
       "streams": [
         "https://amg01438-amg01438c28-vizio-us-10893.playouts.now.amagi.tv/playlist.m3u8",
         "https://content.uplynk.com/channel/9d4e02c9c3544c269d32e6b316792c8f.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qOPmgRFdLSP5js",
+    "name": "ABC 28 Tampa Bay FL (WFTS)",
+    "sources": {
+      "streams": [
+        "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1823,20 +1852,6 @@
     "sources": {
       "streams": [
         "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ja6EElPa0r06Pj",
-    "name": "Al-Fady TV",
-    "sources": {
-      "streams": [
-        "https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -3874,62 +3889,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "UdwLrkNBomgYFb",
-    "name": "CAN TV19",
-    "sources": {
-      "streams": [
-        "https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fOG1qbogQZTVfu",
-    "name": "CAN TV21",
-    "sources": {
-      "streams": [
-        "https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8Cr0FQW3gzyE90",
-    "name": "CAN TV27",
-    "sources": {
-      "streams": [
-        "https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mRzNta4plxOYPT",
-    "name": "CAN TV36",
-    "sources": {
-      "streams": [
-        "https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "u6fAjPTTKZCrjJ",
     "name": "Canal de la Fe",
     "sources": {
@@ -4754,7 +4713,7 @@
     "name": "Channel One",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/DyP0hl_qMVg"
+        "https://www.youtube-nocookie.com/embed/JO7QLnOlXG8"
       ]
     },
     "languages": [
@@ -6706,6 +6665,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "UKFKknT6Mn80n5",
+    "name": "Disney Kids: Winnie the Pooh",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/8FpBUTV25xk"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Ge1ZHaFi4hsusD",
     "name": "District of Columbia Network",
     "sources": {
@@ -6872,8 +6845,7 @@
     "name": "Dr. Gene Scott",
     "sources": {
       "streams": [
-        "https://wescottcc.piksel.tech/hls/live/2041478/adp/playlist.m3u8",
-        "https://wescottcc.piksel.tech/Manifest/UTB-NetworkStream.m3u8"
+        "https://wescottcc.piksel.tech/hls/live/2041478/adp/playlist.m3u8"
       ]
     },
     "languages": [
@@ -7247,7 +7219,7 @@
       "streams": [
         "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-distrotv/playlist.m3u8",
         "https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8",
-        "https://estrellatv-glewed.amagi.tv/playlist.m3u8"
+        "https://estrellatv-oando.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -7508,6 +7480,21 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "c0yG5xI2YUavP8",
+    "name": "FilAmTV Network",
+    "sources": {
+      "streams": [
+        "https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "tgl"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -8254,6 +8241,20 @@
     "sources": {
       "streams": [
         "https://amg00346-amg00346c32-amgplt0022.playout.now3.amagi.tv/playlist/amg00346-amg00346c32-amgplt0022/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "zxx"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "wbSmew9Z4JHKKx",
+    "name": "FREE Vibes Scenery",
+    "sources": {
+      "streams": [
+        "https://amg00346-amg00346c31-amgplt0022.playout.now3.amagi.tv/playlist/amg00346-amg00346c31-amgplt0022/playlist.m3u8"
       ]
     },
     "languages": [
@@ -9326,21 +9327,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5lk4jRIz7MHSbE",
-    "name": "Hmong Star TV",
-    "sources": {
-      "streams": [
-        "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "hmn",
-      "vie"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "g07HYkIFcgQ1r4",
     "name": "Hmong TV Network",
     "sources": {
@@ -10364,22 +10350,8 @@
     "name": "KNTV 11.1",
     "sources": {
       "streams": [
-        "https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8?ads.xumo_channelId=88889711a&ads.xumo_ifaType=&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "iQ5p9seSJcyLBu",
-    "name": "KNXV-TV 61.1",
-    "sources": {
-      "streams": [
-        "https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8",
-        "https://content.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec.m3u8"
+        "https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8?ads.xumo_channelId=88889711a&ads.xumo_ifaType=&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA",
+        "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/62e034b4-da92-4e69-92a9-6da407d3683e/4.m3u8"
       ]
     },
     "languages": [
@@ -10508,8 +10480,8 @@
     "name": "KSAZ-DT1",
     "sources": {
       "streams": [
-        "https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8",
-        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8"
+        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8",
+        "https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8"
       ]
     },
     "languages": [
@@ -10740,6 +10712,20 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/NAy3qBn65qQ"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ttd3hwX2ADeiyl",
+    "name": "LA36",
+    "sources": {
+      "streams": [
+        "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8"
       ]
     },
     "languages": [
@@ -11239,6 +11225,20 @@
     "sources": {
       "streams": [
         "https://lonestar-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oVkJiGLS7GvclB",
+    "name": "Lone Star",
+    "sources": {
+      "streams": [
+        "https://cineverse.g-mana.live/media/901011e7-9149-48cb-aabc-9218760e54fe/master.m3u8"
       ]
     },
     "languages": [
@@ -11903,6 +11903,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "K9NktdljijxsEw",
+    "name": "Mission TV",
+    "sources": {
+      "streams": [
+        "https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "trjvtLbixg6iUs",
     "name": "MLB",
     "sources": {
@@ -12428,20 +12442,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "J90fLlMOnbjdRr",
-    "name": "NAT TV",
-    "sources": {
-      "streams": [
-        "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tha"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1juHBAKtJpASKF",
     "name": "Natick Education Channel",
     "sources": {
@@ -12780,6 +12780,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vNI15yivA6OmrX",
+    "name": "NBC KNBC",
+    "sources": {
+      "streams": [
+        "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/9ec16267-b02f-4553-8ced-eb5609a94412/4.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sCs71Z38Bq97Sg",
+    "name": "NBC KNSD",
+    "sources": {
+      "streams": [
+        "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/85a43b7d-9bec-4ab5-85a6-6d4a02b6c733/4.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "LSoGDBr7qw33OY",
     "name": "NBC LX Home",
     "sources": {
@@ -12805,7 +12833,7 @@
         "https://pb-o6czxr182vtiv.akamaized.net/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/SqO0I8_51YI"
+        "https://www.youtube-nocookie.com/embed/UnziRR1jGk8"
       ]
     },
     "languages": [
@@ -12836,6 +12864,20 @@
     "sources": {
       "streams": [
         "https://video.tegnaone.com/wkyc/live/v1/manifest/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WKYC-Production/d39cf8a9-40a6-4cba-85f7-6c9d633843b3/2.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "erlq2cH2J7SQ2H",
+    "name": "NBC WNBC",
+    "sources": {
+      "streams": [
+        "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/29b94913-6f38-4c8e-bc25-5dad02d3276f/4.m3u8"
       ]
     },
     "languages": [
@@ -13203,20 +13245,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "e6vVftJ1IvJN45",
-    "name": "NowMedia Television Spanish",
-    "sources": {
-      "streams": [
-        "https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ZemN0Bg2YQpIyA",
     "name": "NRBTV",
     "sources": {
@@ -13313,6 +13341,20 @@
       "streams": [
         "https://a-cdn.herringnetwork.com/affiliate/oane/playlist.m3u8",
         "https://a-cdn.klowdtv.com/live1/oane/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dWVhjI6jTHMbd9",
+    "name": "OAN Plus KPVM-LD",
+    "sources": {
+      "streams": [
+        "https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8"
       ]
     },
     "languages": [
@@ -13745,21 +13787,6 @@
     },
     "languages": [
       "fas"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "troXVuExuiRqrq",
-    "name": "Payam-e-Afghan TV",
-    "sources": {
-      "streams": [
-        "https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "prd",
-      "pus"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -14700,21 +14727,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "JKjDnFyeBvaeC8",
-    "name": "Radio Tele Sentinel",
-    "sources": {
-      "streams": [
-        "https://59d39900ebfb8.streamlock.net/radiotelesentinel/radiotelesentinel/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "fra",
-      "hat"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "IeCRtJXgeimNaz",
     "name": "Radio y Television Marti",
     "sources": {
@@ -14762,6 +14774,20 @@
     "sources": {
       "streams": [
         "https://dt9mwqwe98q7o.cloudfront.net/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "X4cIIArb4Huvp3",
+    "name": "RAINPORT",
+    "sources": {
+      "streams": [
+        "https://r7ai.xyz/rainport/live.m3u8"
       ]
     },
     "languages": [
@@ -15247,21 +15273,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "jmVFyGS6TnP3cI",
-    "name": "RTN Chicago",
-    "sources": {
-      "streams": [
-        "https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "ron"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "y0L2gqmk53MfUg",
@@ -16255,8 +16266,8 @@
     "name": "Sonic TV",
     "sources": {
       "streams": [
-        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16764",
-        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260"
+        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260",
+        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16764"
       ]
     },
     "languages": [
@@ -16481,7 +16492,6 @@
     "name": "SportsGrid",
     "sources": {
       "streams": [
-        "https://sportsgrid-plex.amagi.tv/playlist.m3u8",
         "https://sportsgrid-samsungus.amagi.tv/playlist.m3u8",
         "https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8"
       ]
@@ -17276,6 +17286,20 @@
     },
     "languages": [
       "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "93PceWk64qN1FD",
+    "name": "TG Junior",
+    "sources": {
+      "streams": [
+        "https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -19061,6 +19085,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "fg8Ci5rWERRdEL",
+    "name": "Unicorn Academy",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/jyLJsEMxf-M"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "dpOuq9yD828GYb",
     "name": "UniMas Central",
     "sources": {
@@ -19237,9 +19275,6 @@
         "https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8",
         "https://a-cdn.klowdtv.com/live3/usatoday_720p/playlist.m3u8",
         "https://amg00731-gannettcoinc-usatodaynews-vizious-vfqc9.amagi.tv/playlist/amg00731-gannettcoinc-usatodaynews-vizious/playlist.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/5CPRdXGq8UQ"
       ]
     },
     "languages": [
@@ -19258,20 +19293,6 @@
     },
     "languages": [
       "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "TJSrDwkBKMXx01",
-    "name": "VBS TV",
-    "sources": {
-      "streams": [
-        "https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "vie"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -20562,20 +20583,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "qOPmgRFdLSP5js",
-    "name": "WFTS-TV 32.1",
-    "sources": {
-      "streams": [
-        "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "g8he4VwvnzNi6M",
     "name": "WFTX News Fort Myers FL",
     "sources": {
@@ -20771,20 +20778,6 @@
     ],
     "country": "us",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tPfKuH6MuWvATT",
-    "name": "Wicked Tuna",
-    "sources": {
-      "streams": [
-        "https://amg00353-amg00353c55-amgplt0022.playout.now3.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
   },
   {
     "nanoid": "kNn8QKGmWQW9iZ",
@@ -21642,8 +21635,7 @@
     "sources": {
       "streams": [
         "https://amg00143-younghollywoodfast-amg00143c1-cineverse-us-946.playouts.now.amagi.tv/playlist/amg00143-younghollywoodfast-younghollywood-cineverseus/playlist.m3u8",
-        "https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8",
-        "https://younghollywood-vizio.amagi.tv/playlist.m3u8"
+        "https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [

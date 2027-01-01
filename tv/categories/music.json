@@ -90,7 +90,8 @@
     "sources": {
       "streams": [
         "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1257/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
+        "https://fta.ektv.in/live/771/master.m3u8"
       ]
     },
     "languages": [
@@ -955,20 +956,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Lk2MXbqIFnMEMM",
-    "name": "City Eden Classic Music",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/47400/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "S1ZYN7hADGka8A",
     "name": "City TV",
     "sources": {
@@ -1366,6 +1353,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "RszKNvM58V3E5m",
+    "name": "Dismar Radio TV",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "04DHM2NaCjakkb",
     "name": "DMF",
     "sources": {
@@ -1562,20 +1563,6 @@
       "eng"
     ],
     "country": "jm",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "FuiSRD0mYmX331",
-    "name": "Farra Play",
-    "sources": {
-      "streams": [
-        "https://stream.farra.com.py/live/farra_low.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
     "isGeoBlocked": false
   },
   {
@@ -1776,20 +1763,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "IJ7gZA2UwesadP",
-    "name": "Galactica TV",
-    "sources": {
-      "streams": [
-        "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "8gsIGJHNjegWLu",
     "name": "Genial TV",
     "sources": {
@@ -1836,7 +1809,8 @@
     "name": "Happy Radio TV",
     "sources": {
       "streams": [
-        "https://tv.mediacp.eu:8081/happyradio/index.m3u8"
+        "https://tv.mediacp.eu:8081/happyradio/index.m3u8",
+        "https://tv.happyradio.fm/live/index.m3u8"
       ]
     },
     "languages": [
@@ -2359,20 +2333,6 @@
       "heb"
     ],
     "country": "il",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4MzSBBmB0C1tiF",
-    "name": "Karibena",
-    "sources": {
-      "streams": [
-        "https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
     "isGeoBlocked": false
   },
   {
@@ -3052,7 +3012,8 @@
     "name": "MasMusica FM",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/masmusica.m3u8"
+        "https://movil.ejeserver.com/live/masmusica.m3u8",
+        "https://video.ejeserver.com/live/masmusica.m3u8"
       ]
     },
     "languages": [
@@ -3175,34 +3136,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "8JZH2jVeoWilfK",
-    "name": "Melody FM",
-    "sources": {
-      "streams": [
-        "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "jo",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5gU0KM4Sn73Y6s",
-    "name": "Messatida TV",
-    "sources": {
-      "streams": [
-        "https://rtmp.streams.ovh:8081/mtv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ell"
-    ],
-    "country": "gr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "iKWwtXoSIYPCGC",
     "name": "Metaleitor TV",
     "sources": {
@@ -3249,6 +3182,7 @@
     "name": "mfm",
     "sources": {
       "streams": [
+        "https://hms-cdn-mtv-datacamp.pfsdns.com/live/mfm/playlist.m3u8",
         "https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8"
       ]
     },
@@ -3862,6 +3796,7 @@
     "name": "One TV",
     "sources": {
       "streams": [
+        "https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8",
         "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8"
       ]
     },
@@ -4418,20 +4353,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Lj0jcKEiUbdUoD",
-    "name": "Punjabi Music HD",
-    "sources": {
-      "streams": [
-        "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8"
-      ]
-    },
-    "languages": [
-      "pan"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Jsd2dlDoikBw5b",
     "name": "Punto Rojo Radio",
     "sources": {
@@ -4574,20 +4495,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "79RGODupZW3p8n",
-    "name": "Radio Carnaval TV",
-    "sources": {
-      "streams": [
-        "https://eu1.servers10.com:8081/8116/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "BnzbysvLZ1mHZ2",
     "name": "Radio Clasica TV",
     "sources": {
@@ -4627,20 +4534,6 @@
       "spa"
     ],
     "country": "py",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Xt24rqtDs7DtGk",
-    "name": "Radio Conexion Web TV",
-    "sources": {
-      "streams": [
-        "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
     "isGeoBlocked": false
   },
   {
@@ -4945,20 +4838,6 @@
     "sources": {
       "streams": [
         "https://media.3netmedia.ro/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "BEYVH24fbdnqEV",
-    "name": "Radio Romania Antena Satelor",
-    "sources": {
-      "streams": [
-        "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
       ]
     },
     "languages": [
@@ -7024,8 +6903,7 @@
     "name": "Turbo Mix Radio TV",
     "sources": {
       "streams": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8",
-        "https://7.innovatestream.pe:19360/turbomixoficial/turbomixoficial.m3u8"
+        "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8"
       ]
     },
     "languages": [
@@ -7061,34 +6939,6 @@
       "hun"
     ],
     "country": "de",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mLgNvZ4NFF7VAQ",
-    "name": "TV Cidade",
-    "sources": {
-      "streams": [
-        "https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "cv",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "PqhSs4QgiYSTPX",
-    "name": "TV Exitos",
-    "sources": {
-      "streams": [
-        "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
     "isGeoBlocked": false
   },
   {
@@ -7173,20 +7023,6 @@
       "spa"
     ],
     "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "njbWsA8ODBjdM0",
-    "name": "Urbana Play 104.3 FM",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/YZ9McjQQJTA"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
     "isGeoBlocked": false
   },
   {
@@ -7507,6 +7343,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "K5EAZFvuWObb4f",
+    "name": "VIVA Russia",
+    "sources": {
+      "streams": [
+        "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "KTfqjR2nJysy7l",
     "name": "VM Latino",
     "sources": {
@@ -7730,6 +7580,20 @@
       "sqi"
     ],
     "country": "rs",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bT3Q0cJiDVoIml",
+    "name": "ZikaTV",
+    "sources": {
+      "streams": [
+        "https://tv.zikamansle.fr/flux-direct/live.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
     "isGeoBlocked": false
   },
   {

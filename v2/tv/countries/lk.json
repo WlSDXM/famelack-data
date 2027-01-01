@@ -32,38 +32,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "WDEjDpDWifIyr0",
-    "name": "Imai TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "tam"
-    ],
-    "country": "lk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "aPS8EfkYXWdlK5",
-    "name": "Jaya TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://live.jayatv.lk/hls/stream.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "sin"
-    ],
-    "country": "lk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Peq2FVjvdeypXQ",
     "name": "Jaya Tv Live",
     "sources": {
@@ -110,7 +78,21 @@
     "name": "Methmaga TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/0Vs9Q045H3Y"
+        "https://www.youtube-nocookie.com/embed/ODEnLCTYOSc"
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2kFmLsUZ8zPq3c",
+    "name": "Newsfirst Sri Lanka",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/QH2MvNfT-IA"
       ]
     },
     "languages": [

@@ -227,11 +227,39 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "g2oDIGkwBMwsy6",
-    "name": "Extrema TV",
+    "nanoid": "0qduamfMKf5AXL",
+    "name": "GAM TV",
     "sources": {
       "streams": [
-        "https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8"
+        "https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WGsDfHy5YE0QGF",
+    "name": "GAMTV.cr",
+    "sources": {
+      "streams": [
+        "https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GD6GIT9MV0x6kz",
+    "name": "Garabito TV",
+    "sources": {
+      "streams": [
+        "https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8"
       ]
     },
     "languages": [

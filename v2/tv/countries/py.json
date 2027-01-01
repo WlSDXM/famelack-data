@@ -160,12 +160,28 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FuiSRD0mYmX331",
-    "name": "Farra Play",
+    "nanoid": "RszKNvM58V3E5m",
+    "name": "Dismar Radio TV",
     "sources": {
       "streams": [
         {
-          "url": "https://stream.farra.com.py/live/farra_low.m3u8"
+          "url": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OETM24DdxaHZfM",
+    "name": "Invasiva TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tv-omega-nine.vercel.app/hls/live.m3u8"
         }
       ]
     },
@@ -208,6 +224,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "KKXSDc79SjuRMG",
+    "name": "Nanduti",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nanduti.b-cdn.net/720p.m3u8"
+        },
+        {
+          "url": "https://nanduti.b-cdn.net/Source.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "VI1f12kgFZ6WBR",
     "name": "Oasis TV",
     "sources": {
@@ -240,22 +275,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "HxsHxTV92v3WvN",
-    "name": "Oviedo TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "DTGn1oGPUrbYoj",
     "name": "Paraguay TV",
     "sources": {
@@ -267,6 +286,38 @@
     },
     "languages": [
       "gug",
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2BUOGme9iVm1bq",
+    "name": "Popu TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bcFsomEBowqYIB",
+    "name": "Productiva TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion"
+        }
+      ]
+    },
+    "languages": [
       "spa"
     ],
     "country": "py",
@@ -337,6 +388,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "dLi3714dJiy1F0",
+    "name": "RCC TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ERBtwPcBChyLTj",
     "name": "Red Digital",
     "sources": {
@@ -375,6 +442,22 @@
       "streams": [
         {
           "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Bh84z57kxBjP95",
+    "name": "Republica TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8"
         }
       ]
     },

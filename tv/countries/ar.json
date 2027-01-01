@@ -336,6 +336,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "6iBS7M1tfSU4qM",
+    "name": "Canal 4 Jujuy",
+    "sources": {
+      "streams": [
+        "https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "D3rtXC7Gev4etZ",
     "name": "Canal 4 Posadas",
     "sources": {
@@ -355,20 +369,6 @@
     "sources": {
       "streams": [
         "https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5VJcSR2emAtR9y",
-    "name": "Canal 4 Teleaire",
-    "sources": {
-      "streams": [
-        "https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8"
       ]
     },
     "languages": [
@@ -424,7 +424,7 @@
     "name": "Canal 6 ERTV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6LjYZ2CP4rg"
+        "https://www.youtube-nocookie.com/embed/EqU1z4wMhzA"
       ]
     },
     "languages": [
@@ -970,20 +970,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4EvTOsIv6UsT6I",
-    "name": "CNM Noticias",
-    "sources": {
-      "streams": [
-        "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "2AGk1JCz9glYtB",
     "name": "Correa Radiovision",
     "sources": {
@@ -1139,20 +1125,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uvdbgKYfuDPGUL",
-    "name": "El Observador 107.9",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/CH4NsgJguro"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "GdDjRTp2cOF0FH",
     "name": "El Ocho",
     "sources": {
@@ -1200,20 +1172,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/Vh8xmLBJtR8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rvSLmYJvnwZ691",
-    "name": "El Tres TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/urfXTpUpw1o"
       ]
     },
     "languages": [
@@ -1343,20 +1301,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/FEWZjXJ7M0c"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4QXgwdYwMkY8d0",
-    "name": "LAMIL35 TV",
-    "sources": {
-      "streams": [
-        "https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1607,20 +1551,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Xt24rqtDs7DtGk",
-    "name": "Radio Conexion Web TV",
-    "sources": {
-      "streams": [
-        "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "o5d38JZC1UjVec",
     "name": "Radio Mitre",
     "sources": {
@@ -1845,11 +1775,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "0RDZ86LiXSDIjn",
-    "name": "TIV Television",
+    "nanoid": "opONuJHuzFw4wK",
+    "name": "TN",
     "sources": {
       "streams": [
-        "https://videohd.live:19360/8008/8008.m3u8"
+        "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8"
       ]
     },
     "languages": [
@@ -1864,20 +1794,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/cb12KmMMDJA"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "CrbLDK4J6DlzaV",
-    "name": "TV Canal 72",
-    "sources": {
-      "streams": [
-        "https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1929,6 +1845,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "EKNDDi7VGJbPZ6",
+    "name": "TyC Sports",
+    "sources": {
+      "streams": [
+        "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "3ZLaMvkVe8VBbx",
     "name": "Unife TV",
     "sources": {
@@ -1963,20 +1893,6 @@
     "sources": {
       "streams": [
         "https://cloud.tvomix.com/URBANMIX/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "njbWsA8ODBjdM0",
-    "name": "Urbana Play 104.3 FM",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/YZ9McjQQJTA"
       ]
     },
     "languages": [

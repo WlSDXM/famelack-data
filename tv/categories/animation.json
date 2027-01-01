@@ -652,20 +652,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4QXgwdYwMkY8d0",
-    "name": "LAMIL35 TV",
-    "sources": {
-      "streams": [
-        "https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vMgWGkw75a08Mt",
     "name": "Mangas",
     "sources": {
@@ -812,7 +798,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PqhCW1O_GrM"
+        "https://www.youtube-nocookie.com/embed/ocVIoHb4mxI"
       ]
     },
     "languages": [
@@ -941,8 +927,8 @@
     "name": "Sonic TV",
     "sources": {
       "streams": [
-        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16764",
-        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260"
+        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260",
+        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16764"
       ]
     },
     "languages": [

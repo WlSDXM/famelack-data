@@ -841,6 +841,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ioAW5Hy7e9f7fU",
+    "name": "Chithiram",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "xd4eD43c9R6WmY",
     "name": "Christian Youth Channel CYC",
     "sources": {
@@ -1155,6 +1171,20 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/F4Tnje7wi-o"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UKFKknT6Mn80n5",
+    "name": "Disney Kids: Winnie the Pooh",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/8FpBUTV25xk"
       ]
     },
     "languages": [
@@ -1538,6 +1568,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "0xr9dDKplwszmy",
+    "name": "Kids TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://origin5.mediacdn.ru/live/kidstv/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "X98dZJpeNVSZmP",
     "name": "KidsFlix",
     "sources": {
@@ -1652,6 +1698,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e5EXvO8ucfhlsQ",
+    "name": "Leo Si Penjaga Alam",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/K-rJQ0XMdHo"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -2235,7 +2295,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-5_D5wRIZiY"
+        "https://www.youtube-nocookie.com/embed/vO3Es9Mu1mM"
       ]
     },
     "languages": [
@@ -2654,7 +2714,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/RMRgPYG_5UA"
+        "https://www.youtube-nocookie.com/embed/JLD33Fk-ATM"
       ]
     },
     "languages": [
@@ -2668,7 +2728,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/FoUYtjO2aHw"
+        "https://www.youtube-nocookie.com/embed/SPrl78B_lhQ"
       ]
     },
     "languages": [
@@ -2764,6 +2824,22 @@
       "eng"
     ],
     "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "93PceWk64qN1FD",
+    "name": "TG Junior",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -2971,22 +3047,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "YCPZsdEDhEaJOB",
-    "name": "TRT Cocuk",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "aIKbRpQHmkkXLq",
     "name": "TRT Diyanet Cocuk",
     "sources": {
@@ -3107,6 +3167,20 @@
         {
           "url": "https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8"
         }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fg8Ci5rWERRdEL",
+    "name": "Unicorn Academy",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/jyLJsEMxf-M"
       ]
     },
     "languages": [

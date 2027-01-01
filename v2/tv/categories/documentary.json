@@ -32,6 +32,38 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "5ZGnLxWOqASmvp",
+    "name": "Asharq Discovery",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-discovery.asharq.com/asharq.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eNsC6GxX1XiJq8",
+    "name": "Asharq Documentary",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-documentary.asharq.com/asharq.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "54R2DRyAaS8Mcs",
     "name": "Atlas",
     "sources": {
@@ -68,6 +100,22 @@
     ],
     "country": "us",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "OULTM0gM1sr5Ul",
+    "name": "BBC Earth Turkiye",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://one.st23.lol/hls/bbc/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eQ0MWZIQb0YBdg",

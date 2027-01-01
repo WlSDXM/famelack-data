@@ -148,7 +148,7 @@
     "name": "JapaNews24",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/pw6MUaf8brQ"
+        "https://www.youtube-nocookie.com/embed/bTGL9FiBMuw"
       ]
     },
     "languages": [
@@ -177,20 +177,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/j0SW3bmbiMc"
-      ]
-    },
-    "languages": [
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "LXJZE9lLeFU629",
-    "name": "MRO",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/p9wdUJmQTxA"
       ]
     },
     "languages": [
@@ -351,7 +337,7 @@
     "name": "STV News Hokkaido",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Fc70w2PSU5I"
+        "https://www.youtube-nocookie.com/embed/mPlfhar7wIM"
       ]
     },
     "languages": [

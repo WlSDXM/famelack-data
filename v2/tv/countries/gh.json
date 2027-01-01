@@ -1,21 +1,5 @@
 [
   {
-    "nanoid": "zv2UQ2zMvKk0XR",
-    "name": "Adinkra TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "gh",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "BA9iVpakjBBwDS",
     "name": "Adom TV",
     "sources": {
@@ -36,6 +20,22 @@
       "streams": [
         {
           "url": "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "gh",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hqS1qCVILZbC3f",
+    "name": "AP TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8"
         }
       ]
     },
